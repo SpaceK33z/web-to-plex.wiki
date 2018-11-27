@@ -5,12 +5,12 @@
 ### v0.1 / [SpaceK33z@9e81a0cf17e165a0850cfcdfdfa0d4b674dbfb6b](https://github.com/SpaceK33z/web-to-plex/commit/9e81a0cf17e165a0850cfcdfdfa0d4b674dbfb6b)
 
 - Removed CouchPotato settings as they were unused (later redacted: v0.2.2.0)
-- **Added Flenix as a supported site**
+- **Added Flenix as a supported site** (later redacted: v4.0.0.0)
 
 ### v0.2 / [SpaceK33z@f3564c87241265a7913c043d0aa0e11cbff7c2c3](https://github.com/SpaceK33z/web-to-plex/commit/f3564c87241265a7913c043d0aa0e11cbff7c2c3)
 
-- Fixed Flenix downloading bug
-- Updated button style (Flenix only)
+- ~~Fixed Flenix downloading bug~~
+- ~~Updated button style (Flenix only)~~
 - Began versioning at 0.2
 
 ### v0.2.0.1 / [SpaceK33z@f3b9b52408d360e24263df1a5a22c86d6197f585](https://github.com/SpaceK33z/web-to-plex/commit/f3b9b52408d360e24263df1a5a22c86d6197f585)
@@ -19,7 +19,7 @@
 
 ### v0.2.1.2 / [SpaceK33z@b4c8d89e6c8fd123ff68be262ab1e2503af4ae09](https://github.com/SpaceK33z/web-to-plex/commit/b4c8d89e6c8fd123ff68be262ab1e2503af4ae09)
 
-- Added multiple button locations to Flenix (later redacted: v3.0.0.0)
+- ~~Added multiple button locations to Flenix (later redacted: v3.0.0.0)~~
 - **Added Web to Plex logos**
 - Restructured file layout
 
@@ -69,7 +69,7 @@
 ## v0.5.1.0 / [SpaceK33z@e8609920e3b2005d8979a0df16b8a309a9221a32](https://github.com/SpaceK33z/web-to-plex/commit/e8609920e3b2005d8979a0df16b8a309a9221a32)
 
 - **Removed Firefox support**
-- Added multiple Flenix domains
+- ~~Added multiple Flenix domains~~
 
 ## v1.0.0.0 / [SpaceK33z@b05ebfa7230810cb30ca39f72613b2ef7409e4f0](https://github.com/SpaceK33z/web-to-plex/commit/b05ebfa7230810cb30ca39f72613b2ef7409e4f0)
 
@@ -87,7 +87,7 @@
 
 ## v1.1.0.0 / [SpaceK33z@a321795c6fdf6917542d56f2a45301cd326191c6](https://github.com/SpaceK33z/web-to-plex/commit/a321795c6fdf6917542d56f2a45301cd326191c6)
 
-- **Added The Movide DB as a search source for Plex, Radarr, and Sonarr**
+- **Added The Movie DB as a search source for Plex, Radarr, and Sonarr**
 
 ## v1.1.1.0 / [SpaceK33z@93a79bdb04b0ad43c37538cc25042d9bbfefd642](https://github.com/SpaceK33z/web-to-plex/commit/93a79bdb04b0ad43c37538cc25042d9bbfefd642)
 
@@ -150,7 +150,7 @@
 ## v2.0.0.0 / [SpaceK33z@b28951d45f17efc609f2fda5a281193e2c17b613](https://github.com/SpaceK33z/web-to-plex/commit/b28951d45f17efc609f2fda5a281193e2c17b613)
 
 - **Updated code to be scope dependent**
-- **Made other changes to make the plugin P.R. ready, see issue #53**
+- **Made other changes to make the plugin P.R. ready, see issue [#53](https://github.com/SpaceK33z/web-to-plex/issues/53)**
 - **Added the "Plex URL" feature**
 
 ----
@@ -160,15 +160,15 @@
 - **Removed manager requirement (Options | Managers)**
     - unintentional feature; would force the user to have at least one valid manager
 - Hid debugging information
-  - see issue #21 
+  - see issue [#21](https://github.com/SpaceK33z/web-to-plex/issues/21) 
 
 ## v3.0.0.0 / [SpaceK33z@934d4c542df495a551769b1188b6cd049f785d18](https://github.com/SpaceK33z/web-to-plex/commit/934d4c542df495a551769b1188b6cd049f785d18)
 
 - Made numerous changes as a BETA for v4 (explained below)
 
-- Created /change.log
+- Created `/change.log`
     - used in order to keep up with version changes more easily
-- **Removed strict equality for item searches: /utils.js**
+- **Removed strict equality for item searches: `/utils.js`**
     - equality tests for the IDs (IMDb, TVDb, & TMDb) were strict and unpredictable (Number vs. String) and was therefore "dumbed" down to reduce errors
 - Fixed The TV DB error: no air date when series' air date is the current month and year (e.g. Aug 2018 for "Insatiable")
     - the `o.first_airdate` property was undefined and would cause a Type error when the airdate was the current month and year
@@ -180,9 +180,9 @@
     - the last button was ugly and discolored; plus Flenix added more buttons, so I just left the top button
 - Changed Trakt's button location
 - **Added support for Watcher 3 (Movie NZB Manager)**
-    - see issue #24
+    - see issue [#24](https://github.com/SpaceK33z/web-to-plex/issues/24)
 - **Added support for Trakt's "Watch Now" links**
-  - see issue #25
+  - see issue [#25](https://github.com/SpaceK33z/web-to-plex/issues/25)
 
 ## v3.0.1.0 / [SpaceK33z@62bc193b7f24095024aeb6ec473fccfa7753e849](https://github.com/SpaceK33z/web-to-plex/commit/62bc193b7f24095024aeb6ec473fccfa7753e849)
 
@@ -245,7 +245,7 @@
 - Fixed `String..toCaps` in `/utils.js`
 - **Removed Flenix**
   - ~~Fixed Flenix's `isMoviePageReady():boolean`~~
-- Fixed #57
+- Fixed [#57](https://github.com/SpaceK33z/web-to-plex/issues/57)
     - changed IMDb to use the found year instead of the "release year", e.g. "Del Playa (2017 - USA)" v. "Del Playa (2015)" (same movie, different year)
 - Made minor bug changes to `/utils.js`
     - if a title wasn't passed to `findPlexMedia` the script would continue and fail
@@ -255,8 +255,8 @@
 - Suppressed minor errors in `/utils.js`
     - When a movie/show isn't found (given a blank page), then fire a silent error event
 - Fixed the searching algorithm in `/utils.js`
-- **Added the Plugin feature** (due to #37)
-    - added support for [Toloka](https://toloka.to/) ("merged" #37)
+- **Added the Plugin feature** (due to [#37](https://github.com/SpaceK33z/web-to-plex/issues/37))
+    - added support for [Toloka](https://toloka.to/) ("merged" [#37](https://github.com/SpaceK33z/web-to-plex/issues/37))
     - added support for [Shana Project](http://www.shanaproject.com/)
     - added support for [My Anime List](https://myanimelist.com/)
 - Changed the `showNotification` function into the `Notification` class
@@ -265,8 +265,8 @@
     - IMDb
     - Letterboxd
 - Made errors more descriptive
-    - /utils.js
-    - /background.js
+    - `/utils.js`
+    - `/background.js`
 - **Added managers as searchable sources**
     - Added Radarr
     - Added Sonarr
