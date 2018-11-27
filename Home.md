@@ -1,47 +1,82 @@
 *This Wiki is a Work in Progress, and will be updated*
 
-# FAQs
-## What do I need to use Web to Plex?
-You will need:
-  - Google Chrome, Google Chromium (*nix machines), or Mozilla Firefox.
-  - A valid [Plex](https://plex.tv/) account.
-  - At least one valid NZB media manager:
-    - [Radarr](http://radarr.video/)
-    - [Sonarr](https://sonarr.tv/)
-    - [Watcher](https://nosmokingbandit.github.io/)
-    - [Couchpotato](https://couchpota.to/)
+This browser extension searches your [Plex Media Server (PMS)](https://www.plex.tv/downloads/) for matching media on sites like [IMDb](https://imdb.com), letting you immediately open the movie or TV show in Plex, if it is available. If the item isn't found on your PMS, then a download button is added instead.
 
-## Why does the extension ask for permission to change site data?
-This is used in order to add the Web to Plex button to the site.
+Optionally, you can configure [Sonarr](https://sonarr.tv/) (TV Shows), [Radarr](https://radarr.video/) (Movies), [Watcher 3](https://nosmokingbandit.github.io/) (Movies), and/or [CouchPotato](https://couchpota.to/) (Both) in the extension's options. After that, you can immediately add a TV show or movie to CouchPotato/Sonarr/Radarr with one click, right from your favorite site.
 
-For Couchpotato users, this is also used to communicate with Couchpotato (as it requires content embedding).
+![Examples](https://github.com/SpaceK33z/web-to-plex/blob/master/example.png)
 
-## What about my privacy? How are my credentials used?
-Your credentials are stored according to your browser's settings:
-  - Chrome/Chromium: remotely (if enabled) on Google's password servers, or locally (on your device)
-  - Firefox: locally (on your device)
+----
 
-Your credentials are used only to communicate with that service, i.e. your Plex credentials won't be sent to Radarr, only to Plex.
+## Features
+### Easy login
+You can log into Plex using either an access token, or your credentials.
 
-## Why does the extension want access to all sites?
-This permission is used to communicate with HTTPS served pages. In latent terms, if you want to use `https://localhost:32400` (Plex), the extension needs permission to communicate with `https://localhost`. By accessing all URLs, sites can be added much easier, without having to send 2 prompts for access to that site.
+### Download (![download icon](https://github.com/SpaceK33z/web-to-plex/blob/master/src/img/16.png))
+On certain sites (denoted with the "download" icon), the user can choose to save/engage media directly instead of waiting for their NZB manager to find the item.
 
-## Can I use the extension outside of my browser?
-No. The extension runs entirely within your browser, on your device. The extension only communicates with your NZB manager(s), the supported sites, GitHub (this site) if enabled, and the store (where you installed the extension) for updates.
+### Plex It! (![plex it icon](https://github.com/SpaceK33z/web-to-plex/blob/master/src/img/plexit.16.png))
+This button is used as a watchlist service. Click it to open the Plex It! sidebar (left), click it again to add the current item(s) to the list.
 
-## What data is sent to sites I visit?
-Sites are never sent any data from this extension. The site's code is modified with a finished button that contains a URL to Plex (if the item is found), or just a button with IDs that the extension uses later.
+It's primary purpose is to provide a watchlist service on sites that don't support watchlists.
 
-## What if I visit a site that's not on the supported list?
-Sites not approved for full implementation can be found under the **Advance Settings** section of the options page. If the site isn't on that list either, Web to Plex doesn't bother running on that site.
+### Hide Web to Plex (![hide icon](https://github.com/SpaceK33z/web-to-plex/blob/master/src/img/hide.16.png))
+This is used to hide the Web to Plex button. It changes the button's opacity to 10% to make it almost invisible so that it isn't as distracting on sites like Netflix.
 
-Sites that are on this second list must be turned on by the user before they will work.
+### Plex URL
+This is an *moderately advance* setting but is very useful to know. If you know your Plex server's URL (e.g. `https://localhost:32400`), then you can specify this and avoid bandwidth usage, as the extension will communicate with Plex on your device instead of `https://app.plex.tv/`.
 
-## I have an idea, where can I tell someone?
-If you want to request a feature, please [make an issue](https://github.com/SpaceK33z/web-to-plex/issues/new) and add "Feature" to the beginning of the title (e.g. "Feature: Support XYZ.com").
+### Find this
+If you aren't satisfied with a found item, or it is incorrect, you can right click the page and use the **Web to Plex | Find "XYZ"** feature to search for the item.
 
-## I'm having trouble, where can I find help?
-You can find common help items in the next section. If you want to report a bug/problem, please [make an issue](https://github.com/SpaceK33z/web-to-plex/issues/new).
+--------
+
+## Supported sites
+
+*Given in order of completion*
+
+1.  [Movieo](http://movieo.me/)
+2.  [IMDb](http://imdb.com/)
+3.  [Trakt.tv](https://trakt.tv/)
+4.  [Letterboxd](https://letterboxd.com/)
+5.  [GoStream](https://gostream.site/)<sup>1</sup>
+    - Replaced Flenix
+6.  [TV Maze](http://www.tvmaze.com/)
+7.  [The TVDb](https://www.thetvdb.com/)
+8.  [The MovieDb](https://www.themoviedb.org/)
+9.  [VRV](https://vrv.co/)<sup>2</sup>
+10. [Hulu](https://hulu.com/)<sup>2/3/4</sup>
+11. [Google Play Store](https://play.google.com/store/movies/)
+    - Also runs on Google search results
+12. [iTunes](https://itunes.apple.com/)<sup>3/5</sup>
+13. [Metacritic](http://www.metacritic.com/)<sup>4</sup>
+14. [Fandango](https://www.fandango.com/)
+15. [Amazon](https://www.amazon.com/)<sup>5</sup>
+16. [Vudu](https://www.vudu.com/)
+17. [Verizon](https://www.tv.verizon.com/)
+18. [CouchPotato](http://couchpotato.life/)
+19. [Rotten Tomatoes](https://www.rottentomatoes.com/)
+20. [ShowRSS](https://showrss.info/)<sup>1</sup> (button isn't meant to appear)
+21. [Netflix](https://netflix.com/)<sup>3</sup>
+22. [Toloka](https://toloka.to/)<sup>6</sup>
+23. [Shana Project](https://www.shanaproject.com/)<sup>6</sup>
+24. [My Anime List](https://myanimelist.com/)<sup>6</sup>
+
+*Notes*
+
+- `1` *This site uses the `Right click | Web to Plex | Save as...` feature (file download), or a direct link (usually magnet URL).*
+- `2` *This site has a loading issue, simply refresh the page if the button doesn't appear.*
+- `3` *This site doesn't allow media browsing, or requires a subscription beforehand.*
+- `4` *This site is network intensive (loads slowly). Be patient.*
+- `5` *This site is known to update frequently, support may change without notice.*
+- `6` *This site is only supported via a plugin (enabled in the settings)*
+
+## Requirements
+
+- [**Plex Media Server v1.4.3.0**](https://www.plex.tv/downloads/#getdownload) or higher
+- Before using the [extension](chrome://extensions/), you must configure the settings
+
+--------
 
 # Troubleshooting
 ## I can't find my Plex token, what should I do?
@@ -50,3 +85,9 @@ Plex offers a [detailed guide](https://support.plex.tv/hc/en-us/articles/2040594
 If you still can't seem to find your plex token, then please use the alternative method under **Web to Plex Options | Plex Settings | Login | Login Settings** and provide your username and password used to login to Plex.
 
 *Please note that your credentials won't be saved, only your **Plex token.***
+
+## I have an idea, where can I tell someone?
+If you want to request a feature, please [make an issue](https://github.com/SpaceK33z/web-to-plex/issues/new) and add "Feature" to the beginning of the title (e.g. "Feature: Support XYZ.com").
+
+## I'm having trouble, where can I find help?
+You can find common help items in the next section. If you want to report a bug/problem, please [make an issue](https://github.com/SpaceK33z/web-to-plex/issues/new).
