@@ -42,12 +42,12 @@ No. The extension runs entirely within your browser, on your device. The extensi
 ## What data is sent to sites I visit?
 Sites (other than **Plex It!**) are never sent any data from this extension. The site's code is modified with a finished button that contains a URL to Plex (if the item is found), or just a button with IDs that the extension uses later.
 
-Plex It! is sent the same information above, as well as the item's image (if available) once the "add to Plex It!" button is pressed by the user.
+**Plex It!** is sent the same information above, as well as the item's image (if available) once the "add to Plex It!" button is pressed by the user.
 
 ## What if I visit a site that's not on the supported list?
 Sites not approved for full implementation can be found under the **Advance Settings** section of the options page. If the site isn't on that list either, Web to Plex doesn't bother running on that site.
 
-Sites that are on this second list must be turned on by the user before they will work.
+Sites that are on this second list must be enabled by the user before they will work.
 
 ## I have an idea, where can I tell someone?
 If you want to request a feature, please [make an issue](https://github.com/SpaceK33z/web-to-plex/issues/new) and add "Feature" to the beginning of the title (e.g. "Feature: Support XYZ.com").
