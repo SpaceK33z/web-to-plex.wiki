@@ -93,4 +93,4 @@ If you still can't seem to find your plex token, then please use the alternative
 If you want to request a feature, please [make an issue](https://github.com/SpaceK33z/web-to-plex/issues/new) and add "Feature" to the beginning of the title (e.g. "Feature: Support XYZ.com").
 
 ## I'm having trouble, where can I find help?
-You can find common help items in the next section. If you want to report a bug/problem, please [make an issue](https://github.com/SpaceK33z/web-to-plex/issues/new).
+If you want to report a bug/problem, please [make an issue](https://github.com/SpaceK33z/web-to-plex/issues/new).
