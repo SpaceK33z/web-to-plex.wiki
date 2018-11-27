@@ -1,4 +1,3 @@
-# FAQs
 ## What do I need to use Web to Plex?
 You will need:
   - Google Chrome, Google Chromium (*nix machines), or Mozilla Firefox.
