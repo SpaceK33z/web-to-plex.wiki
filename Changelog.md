@@ -97,10 +97,15 @@
   - Amazon
   - Vudu
   - Verizon
+  - Fandango
+  - VRV
+  - Metacritic
+  - GoStream
   - Couchpotato (different from the NZB manager)
   - Rottentomatoes
   - ShowRSS (button not meant to show)
   - Netflix
+  - Google Play Store & Google search
 - Utilized the scoring feature from TVDb
 - Added CORS for API searching
 - Added badge support
