@@ -4,7 +4,7 @@ This browser extension searches your [Plex Media Server (PMS)](https://www.plex.
 
 Optionally, you can configure [Sonarr](https://sonarr.tv/) (TV Shows), [Radarr](https://radarr.video/) (Movies), [Watcher 3](https://nosmokingbandit.github.io/) (Movies), and/or [CouchPotato](https://couchpota.to/) (Both) in the extension's options. After that, you can immediately add a TV show or movie to CouchPotato/Sonarr/Radarr with one click, right from your favorite site.
 
-![Examples](https://github.com/SpaceK33z/web-to-plex/blob/master/example.png)
+![Examples](https://github.com/Ephellon/web-to-plex/blob/master/example.png)
 
 ----
 
@@ -12,21 +12,24 @@ Optionally, you can configure [Sonarr](https://sonarr.tv/) (TV Shows), [Radarr](
 ### Easy login
 You can log into Plex using either an access token, or your credentials.
 
-### Download (![download icon](https://github.com/SpaceK33z/web-to-plex/blob/master/src/img/16.png))
+### Download (![download icon](https://github.com/Ephellon/web-to-plex/blob/master/src/img/16.png))
 On certain sites (denoted with the "download" icon), the user can choose to save/engage media directly instead of waiting for their NZB manager to find the item.
 
-### Plex It! (![plex it icon](https://github.com/SpaceK33z/web-to-plex/blob/master/src/img/plexit.16.png))
+### Plex It! (![plex it icon](https://github.com/Ephellon/web-to-plex/blob/master/src/img/plexit.16.png))
 This button is used as a watchlist service. Click it to open the Plex It! sidebar (left), click it again to add the current item(s) to the list.
 
 It's primary purpose is to provide a watchlist service on sites that don't support watchlists.
 
-### Hide Web to Plex (![hide icon](https://github.com/SpaceK33z/web-to-plex/blob/master/src/img/hide.16.png))
+### Hide Web to Plex (![hide icon](https://github.com/Ephellon/web-to-plex/blob/master/src/img/hide.16.png))
 This is used to hide the Web to Plex button. It changes the button's opacity to 10% to make it almost invisible so that it isn't as distracting on sites like Netflix.
+
+### Reload Web to Plex (![reload icon](https://github.com/Ephellon/web-to-plex/blob/master/src/img/reload.16.png))
+Use this to reload Web to Plex on the current page. This can sometimes fix loading issues or cache errors.
 
 ### Plex URL
 This is an *moderately advance* setting but is very useful to know. If you know your Plex server's URL (e.g. `https://localhost:32400`), then you can specify this and avoid bandwidth usage, as the extension will communicate with Plex on your device instead of `https://app.plex.tv/`.
 
-### Find this
+### Find this | Right Click
 If you aren't satisfied with a found item, or it is incorrect, you can right click the page and use the **Web to Plex | Find "XYZ"** feature to search for the item.
 
 --------
