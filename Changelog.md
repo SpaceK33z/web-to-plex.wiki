@@ -1,9 +1,9 @@
 # NOTES
 
 - **Bolded items** are deemed the most significant, such as added sites and new features
+- This channel is used for finalized versions of the extension
 
-# CHANGELOG (Oldest to Newest) - Alpha Channel
-*This channel is used for finalized versions of the extension.*
+# CHANGELOG (Oldest to Newest)
 
 ### v1.0 / [SpaceK33z@c06a80bec1fbdcb8047a6b2be785542d2d671cb5](https://github.com/SpaceK33z/web-to-plex/commit/c06a80bec1fbdcb8047a6b2be785542d2d671cb5)
 
