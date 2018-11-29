@@ -115,7 +115,7 @@
 - **Began caching found media data**
 - **Added the "Plex URL" feature**
 - **Added support for Watcher 3**
-- **Added the "use loose" feature** (patterning matching the title)
+- **Added the "use loose" feature** (pattern matching the title)
 - **Changed all unique button locations to a static, floating location**
 - **Added the plugin feature**
 - Made errors more descriptive
