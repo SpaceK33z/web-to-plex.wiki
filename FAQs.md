@@ -7,6 +7,7 @@ You will need:
     - [Sonarr](https://sonarr.tv/)
     - [Watcher](https://nosmokingbandit.github.io/)
     - [Couchpotato](https://couchpota.to/)
+    - [Ombi](https://ombi.io/)
 
 ## Why isn't the extension working?
 Please be sure to fill out the options page and **press the save button** at the end of the page.
