@@ -9,6 +9,13 @@ You will need:
     - [Couchpotato](https://couchpota.to/)
     - [Ombi](https://ombi.io/)
 
+## I can't find my Plex token, what should I do?
+Plex offers a [detailed guide](https://support.plex.tv/hc/en-us/articles/204059436-Finding-your-account-token-X-Plex-Token), explaining where and how you can find your Plex token.
+
+If you still can't seem to find your plex token, then please use an alternative method under **Web to Plex Options | Plex Settings | Login | Login Settings**.
+
+*Please note that your credentials won't be saved, only your **Plex token**.*
+
 ## Why isn't the extension working?
 Please be sure to fill out the options page and **press the save button** at the end of the page.
 
