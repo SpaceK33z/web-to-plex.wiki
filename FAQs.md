@@ -1,7 +1,7 @@
 ## What do I need to use Web to Plex?
 You will need:
   - Google Chrome, Google Chromium (*nix machines), or Mozilla Firefox.
-  - A valid [Plex](https://plex.tv/) account.
+  - A valid [Plex](https://plex.tv/) account and functioning server.
   - *At least one valid NZB media manager* (**recommended**):
     - [Radarr](http://radarr.video/)
     - [Sonarr](https://sonarr.tv/)
