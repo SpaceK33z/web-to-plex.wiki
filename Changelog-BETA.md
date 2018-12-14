@@ -290,3 +290,4 @@
 - Added links to the Web to Plex GitHub page in the options page
 - Redid the Web to Plex Wiki
 - Added Ombi support
+- Fixed the notifications (`class Notification`)
