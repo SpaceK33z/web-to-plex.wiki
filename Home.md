@@ -10,27 +10,29 @@ Optionally, you can configure [Sonarr](https://sonarr.tv/) (TV Shows), [Radarr](
 
 ## Features
 ### Easy login
-You can log into Plex using either an access token, or your credentials.
+You can log into Plex using either an access token, your credentials, or Ombi (if setup).
 
 ### Download (![download icon](https://github.com/Ephellon/web-to-plex/blob/master/src/img/16.png))
-On certain sites (denoted with the "download" icon), the user can choose to save/engage media directly instead of waiting for their NZB manager to find the item.
+On certain sites (denoted with the "download" icon), the user can choose to save/engage media directly, instead of waiting for their NZB manager to find the item.
 
 ### Plex It! (![plex it icon](https://github.com/Ephellon/web-to-plex/blob/master/src/img/plexit.16.png))
-This button is used as a watchlist service. Click it to open the Plex It! sidebar (left), click it again to add the current item(s) to the list.
+Click the icon to open **Plex It!** (left sidebar), click it again to add the current item(s) to your list.
 
 It's primary purpose is to provide a watchlist service on sites that don't support watchlists.
 
 ### Hide Web to Plex (![hide icon](https://github.com/Ephellon/web-to-plex/blob/master/src/img/hide.16.png))
-This is used to hide the Web to Plex button. It changes the button's opacity to 10% to make it almost invisible so that it isn't as distracting on sites like Netflix.
+Use this to hide the **Web to Plex** button. It changes the button's opacity to 10% to make it almost invisible so that it isn't as distracting on sites like Netflix.
 
 ### Reload Web to Plex (![reload icon](https://github.com/Ephellon/web-to-plex/blob/master/src/img/reload.16.png))
-Use this to reload Web to Plex on the current page. This can sometimes fix loading issues or cache errors.
+Use this to reload **Web to Plex** on the current page. This can sometimes fix loading issues or cache errors.
 
 ### Plex URL
-This is a *moderately advance* setting but is very useful to know. If you know your Plex server's URL (e.g. `https://localhost:32400`), then you can specify this and avoid bandwidth usage, as the extension will communicate with Plex on your device instead of `https://app.plex.tv/`.
+This is a *moderately advance* setting, but is very useful to know. If you know your Plex server's URL (e.g. `https://localhost:32400`), then you can specify this and avoid bandwidth usage, as the extension will communicate with Plex on your device instead of `https://app.plex.tv/`.
 
 ### Find this | Right Click
 If you aren't satisfied with a found item, or it is incorrect, you can right click the page and use the **Web to Plex | Find "XYZ"** feature to search for the item.
+
+The sites used as search engines (IMDb, TMDb, and TVDb) will automatically create a cached version of the information (for "Local Search" results).
 
 --------
 
@@ -77,17 +79,10 @@ If you aren't satisfied with a found item, or it is incorrect, you can right cli
 ## Requirements
 
 - [**Plex Media Server v1.4.3.0**](https://www.plex.tv/downloads/#getdownload) or higher
+  - **Your server must be functional, as this extension asks it if an item exists!**
 - Before using the [extension](chrome://extensions/), you must configure the settings
 
 --------
-
-# Troubleshooting
-## I can't find my Plex token, what should I do?
-Plex offers a [detailed guide](https://support.plex.tv/hc/en-us/articles/204059436-Finding-your-account-token-X-Plex-Token), explaining where and how you can find your Plex token.
-
-If you still can't seem to find your plex token, then please use the alternative method under **Web to Plex Options | Plex Settings | Login | Login Settings** and provide your username and password used to login to Plex.
-
-*Please note that your credentials won't be saved, only your **Plex token.***
 
 ## I have an idea, where can I tell someone?
 If you want to request a feature, please [make an issue](https://github.com/SpaceK33z/web-to-plex/issues/new) and add "Feature" to the beginning of the title (e.g. "Feature: Support XYZ.com").
