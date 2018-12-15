@@ -8,6 +8,7 @@
 
 - Removed CouchPotato settings as they were unused (later redacted: v0.2.2.0)
 - **Added Flenix as a supported site** (later redacted: v4.0.0.0)
+- **Added support for Sonarr**
 
 ### v0.2 / [SpaceK33z@f3564c8](https://github.com/SpaceK33z/web-to-plex/commit/f3564c87241265a7913c043d0aa0e11cbff7c2c3)
 
