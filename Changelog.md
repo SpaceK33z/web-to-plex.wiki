@@ -80,7 +80,7 @@
 - Fixed edge case that caused the button to not appear on Trakt
 - Fixed bug that caused the button to not appear on Trakt (TV Series)
 
-### v4.0 / unreleased
+### v4.0 / [SpaceK33z@4aaea32](https://github.com/SpaceK33z/web-to-plex/commit/4aaea32034a6a753db6152fbabad76060e7f1420)
 
 - **Added the "Save File" dialog**
 - **Created the Web to Plex logos**
