@@ -124,5 +124,6 @@
   - Radarr
   - Sonarr
   - Ombi
+- **Added support for Sonarr** (see [#14](https://github.com/SpaceK33z/web-to-plex/issues/14))
 - **Added support for Watcher 3** (see [#24](https://github.com/SpaceK33z/web-to-plex/issues/24))
 - **Added Ombi support** (see [#16](https://github.com/SpaceK33z/web-to-plex/issues/16))
