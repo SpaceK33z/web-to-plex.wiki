@@ -291,3 +291,4 @@
 - Redid the Web to Plex Wiki
 - **Added Ombi support**
 - Fixed the notifications (`class Notification`)
+- **Added support for YouTube**
