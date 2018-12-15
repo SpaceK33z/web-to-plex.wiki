@@ -124,3 +124,4 @@
   - Sonarr
   - Ombi
 - **Added Ombi support** (see [#16](https://github.com/SpaceK33z/web-to-plex/issues/16))
+- **Added support for YouTube**
