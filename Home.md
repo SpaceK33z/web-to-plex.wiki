@@ -1,10 +1,23 @@
 *This Wiki is a Work in Progress, and will be updated*
 
+![Examples](https://github.com/SpaceK33z/web-to-plex/blob/master/example.png)
+
 This browser extension searches your [Plex Media Server (PMS)](https://www.plex.tv/downloads/) for matching media on sites like [IMDb](https://imdb.com), letting you immediately open the movie or TV show in Plex, if it is available. If the item isn't found on your PMS, then a download button is added instead.
 
-Optionally, you can configure [Sonarr](https://sonarr.tv/) (TV Shows), [Radarr](https://radarr.video/) (Movies), [Watcher 3](https://nosmokingbandit.github.io/) (Movies), [CouchPotato](https://couchpota.to/) (Both), and/or [Ombi](https://ombi.io/) (Both) in the extension's options. After that, you can immediately add a TV show or movie with one click, right from your favorite site.
+----
 
-![Examples](https://github.com/Ephellon/web-to-plex/blob/master/example.png)
+# NZB Managers
+
+Optionally, you can configure NZB Manager (see support table) in the extension's options. After that, you can immediately add a TV show or movie with one click, right from your favorite site.
+
+## Supported Managers
+| Manager                                         | Movie Support | TV Show Support | Searchable
+| ----------------------------------------------- | ------------- | --------------- | ----------
+| [CouchPotato](https://couchpota.to/)            | Yes           | Yes             |
+| [Watcher 3](https://nosmokingbandit.github.io/) | Yes           |                 |
+| [Radarr](https://radarr.video/)                 | Yes           |                 | Yes
+| [Sonarr](https://sonarr.tv/)                    |               | Yes             | Yes
+| [Ombi](https://ombi.io/)                        | Yes           | Yes             | Yes
 
 ----
 
