@@ -12,18 +12,18 @@ Optionally, you can configure [Sonarr](https://sonarr.tv/) (TV Shows), [Radarr](
 ### Easy login
 You can log into Plex using either an access token, your credentials, or Ombi (if setup).
 
-### Download (![download icon](https://github.com/Ephellon/web-to-plex/blob/master/src/img/16.png))
+### Download (![download icon](https://github.com/SpaceK33z/web-to-plex/blob/master/src/img/16.png))
 On certain sites (denoted with the "download" icon), the user can choose to save/engage media directly, instead of waiting for their NZB manager to find the item.
 
-### Plex It! (![plex it icon](https://github.com/Ephellon/web-to-plex/blob/master/src/img/plexit.16.png))
+### Plex It! (![plex it icon](https://github.com/SpaceK33z/web-to-plex/blob/master/src/img/plexit.16.png))
 Click the icon to open **Plex It!** (left sidebar), click it again to add the current item(s) to your list.
 
 It's primary purpose is to provide a watchlist service on sites that don't support watchlists.
 
-### Hide Web to Plex (![hide icon](https://github.com/Ephellon/web-to-plex/blob/master/src/img/hide.16.png))
+### Hide Web to Plex (![hide icon](https://github.com/SpaceK33z/web-to-plex/blob/master/src/img/hide.16.png))
 Use this to hide the **Web to Plex** button. It changes the button's opacity to 10% to make it almost invisible so that it isn't as distracting on sites like Netflix.
 
-### Reload Web to Plex (![reload icon](https://github.com/Ephellon/web-to-plex/blob/master/src/img/reload.16.png))
+### Reload Web to Plex (![reload icon](https://github.com/SpaceK33z/web-to-plex/blob/master/src/img/reload.16.png))
 Use this to reload **Web to Plex** on the current page. This can sometimes fix loading issues or cache errors.
 
 ### Plex URL
