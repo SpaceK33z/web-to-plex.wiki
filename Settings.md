@@ -1,0 +1,111 @@
+# Plex Settings
+> ## Login | Login Settings
+> ### Use this section to provide/obtain a [Plex token](https://support.plex.tv/hc/en-us/articles/204059436-Finding-your-account-token-X-Plex-Token), and determine which server to get data from.
+
+You can either:
+- **Use your Plex token** &mdash; provide a Plex token 
+- **Login with Plex** &mdash; login with your Plex credentials (they won't be saved, only the token that Plex returns)
+- **Attach to Ombi** &mdash; Ombi's Plex token will be used (shared) by the extension
+  - **Fill in Manager Settings with Ombi?** &mdash; if **Attach to Ombi** is successful the extension will proceed to fill in your remaining settings using Ombi's configuration
+- **Select a server** &mdash; select the server you want the extension to ask for information
+
+> ## Login | Advance
+> ### Use this section to define advance settings for your Plex server.
+
+- **Plex Server URL** &mdash; this address will be used to communicate with Plex (e.g. `http://localhost:32400/`)
+
+----
+
+# Manager Settings
+> ## Ombi | Connection Settings
+> ### Use this section to setup your Ombi connection.
+
+- **Ombi URL** &mdash; the URL for your Ombi server (usually on port `5000`)
+- **Ombi API Key** &mdash; your API Key when connecting to Ombi (can be found at `Ombi | Settings | Ombi`; ask your admin for help if you can't find it)
+
+----
+
+> ## Watcher | Connection Settings
+> ### Use this section to setup your Watcher connection.
+
+- **Watcher URL** &mdash; the URL for your Watcher server (usually on port `9090`)
+- **Watcher API Key** &mdash; your API Key when connecting to Watcher (can be found at `Watcher | Settings | Server`)
+- **Username** &mdash; your Watcher username (default is `watcher`)
+- **Password** &mdash; your Watcher password (default is `rehctaw`)
+- **Watcher Storage Path** &mdash; where to save your media (can only be changed within Watcher)
+- **Quality Profile** &mdash; the quality to save your media
+
+----
+
+> ## Radarr | Connection Settings
+> ### Use this section to setup your Radarr connection.
+
+- **Radarr URL** &mdash; the URL for your Radarr server (usually on port `7878`)
+- **Radarr API Key** &mdash; your API Key when connecting to Radarr (can be found at `Radarr | Settings | General`; enable `Show advanced`)
+- **Username** &mdash; your Radarr username
+- **Password** &mdash; your Radarr password
+- **Radarr Storage Path** &mdash; where to save your media
+- **Quality Profile** &mdash; the quality to save your media
+
+----
+
+> ## Sonarr | Connection Settings
+> ### Use this section to setup your Sonarr connection.
+
+- **Sonarr URL** &mdash; the URL for your Sonarr server (usually on port `8989`)
+- **Sonarr API Key** &mdash; your API Key when connecting to Sonarr (can be found at `Sonarr | Settings | General`; enable `Show advanced`)
+- **Username** &mdash; your Sonarr username
+- **Password** &mdash; your Sonarr password
+- **Sonarr Storage Path** &mdash; where to save your media
+- **Quality Profile** &mdash; the quality to save your media
+
+----
+
+> ## CouchPotato | Connection Settings
+> ### Use this section to setup your CouchPotato connection.
+
+- **CouchPotato URL** &mdash; the URL for your Sonarr server (usually on port `8989`)
+- **CouchPotato API Key** &mdash; your API Key when connecting to CouchPotato (can be found at `CouchPotato | Settings`)
+- **Username** &mdash; your CouchPotato username
+- **Password** &mdash; your CouchPotato password
+
+----
+
+# Other Settings
+> ## Plugins | Experimental Sites
+> ### Use this section to enable/disable experimentally supported sites
+
+*Each site is disabled by default, and may change support without notice.*
+
+----
+
+> ## Advance Settings | List Options
+> ### Use this section to control how the extension handles lists of items
+
+- **AutoGrab** &mdash; should the extension ask before downloading multiple items, or not?
+- **Maximum AutoGrabs** &mdash; if **AutoGrab** is set to continue without the user's permission, how many items are allowed before requiring permission? The absolute maximum is `100`
+
+----
+
+> ## Advance Settings | Search Options
+> ### Use this section to control how the extension searches for media
+
+- **Loose Searching** &mdash; if enabled the extension will attempt to match media using [RegExps](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp) when it has exhausted all other search methods
+  - **Searching Sensitivity** &mdash; if **Loose Searching** is enabled, how strict should the match be before being accepted?
+- **Manager Searching** &mdash; if enabled, the extension will search your managers (if applicable) for media
+
+----
+
+> ## Advance Settings | API Keys
+> ### Use this section to define extra API Keys
+
+*Each API Key may not even be used, or may be used in place of the default key.*
+
+----
+
+> ## Advance Settings | Data Handling
+> ### Use this section to control the extension's data
+
+- **Configuration Data** &mdash; use this to backup/restore your current configuration of the extension (excluding cached searches)
+- **Local Search Cache** &mdash; use this to erase your cached searches (found media information such as correct date, ID, etc.)
+
