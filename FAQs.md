@@ -44,6 +44,9 @@ This permission is used to communicate with HTTPS served pages. In latent terms,
 ## Why is Plex It! on GitHub and not built in?
 This is for easing maintenance. Instead of releasing new versions of Web to Plex everytime Plex It! changes, it can simply be hosted here and changed seamlessly.
 
+## Why is Plex It! running so slow?
+This could be one of many things, but we recommend whitelisting `https://ephellon.github.io/`, `http://localhost/` and `https://localhost/` in your AdBlocker's settings (there aren't any ads, so it's running for no reason).
+
 ## Can I use the extension outside of my browser?
 No. The extension runs entirely within your browser, on your device. The extension only communicates with your NZB manager(s), the supported sites, GitHub (this site) if enabled, and the store (where you installed the extension) for updates.
 
