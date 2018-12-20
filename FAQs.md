@@ -19,8 +19,8 @@ If you still can't seem to find your plex token, then please use an alternative 
 ## Why isn't the extension working?
 Please be sure to fill out the options page and **press the save button** at the end of the page.
 
-## I filled out the options, but it still doesn't work (`Load Unsafe Script` Error)
-For the URLs you've entered, be sure to include `HTTPS` (if you're allowed) and not `HTTP`. If you're not allowed to use `HTTPS`, then please enable the `use secure proxy` option in the Advance settings.
+## I filled out the options, but it still doesn't work (`Mixed Content` Error)
+For the URLs you've entered, be sure to include `HTTPS` (if you're allowed) and not `HTTP`. If you're not allowed to use `HTTPS`, then please enable the `Force Secure Connections` option in the Advance settings.
 
 ## I filled out the options, but it still doesn't work (on Firefox)
 Please be sure you're using the **stable** version from your extension store, or directly from [SpaceK33z](https://github.com/SpaceK33z/web-to-plex/). If you're using the version from [Ephellon](https://github.com/Ephellon/web-to-plex/) then you're using the **unstable** version meant for testing on Chrome **only**.
