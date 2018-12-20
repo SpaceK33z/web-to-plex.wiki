@@ -9,6 +9,8 @@ You can either:
   - **Fill in Manager Settings with Ombi?** &mdash; if **Attach to Ombi** is successful the extension will proceed to fill in your remaining settings using Ombi's configuration
 - **Select a server** &mdash; select the server you want the extension to ask for information
 
+----
+
 > ## Login | Advance
 > ### Use this section to define advance settings for your Plex server.
 
