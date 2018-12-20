@@ -103,6 +103,15 @@ You can either:
 
 ----
 
+> ## Advance Settings | Proxy Settings
+> ### Use this section to control the extension's proxy connection settings
+
+- **Force Secure Connections** &mdash; forces all insecure (HTTP) connections to be proxied through HTTPS.
+  - The current proxy service is maintained by a fellow GitHub user ([@Rob--W](https://github.com/Rob--W/)). The ***Proxy Connection URL*** parameter will be required in future updates to avoid superfluous requests.
+- ***Proxy Connection URL*** &mdash; (__NOT IMPLEMENTED__) specify the proxy URL (and syntax) to use
+
+----
+
 > ## Advance Settings | Data Handling
 > ### Use this section to control the extension's data
 
