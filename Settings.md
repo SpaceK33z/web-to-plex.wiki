@@ -3,11 +3,11 @@
 > ### Use this section to provide/obtain a [Plex token](https://support.plex.tv/hc/en-us/articles/204059436-Finding-your-account-token-X-Plex-Token), and determine which server to get data from.
 
 You can either:
-- **Use your Plex token** &mdash; provide a Plex token 
-- **Login with Plex** &mdash; login with your Plex credentials (they won't be saved, only the token that Plex returns)
-- **Attach to Ombi** &mdash; Ombi's Plex token will be used (shared) by the extension
-  - **Fill in Manager Settings with Ombi?** &mdash; if **Attach to Ombi** is successful the extension will proceed to fill in your remaining settings using Ombi's configuration
-- **Select a server** &mdash; select the server you want the extension to ask for information
+1. **Use your Plex token** &mdash; provide a Plex token 
+2. **Login with Plex** &mdash; login with your Plex credentials (they won't be saved, only the token that Plex returns)
+3. **Attach to Ombi** &mdash; Ombi's Plex token will be used (shared) by the extension
+- **Fill in Manager Settings with Ombi?** &mdash; if **Attach to Ombi** is successful the extension will proceed to fill in your remaining settings using Ombi's configuration
+- **Select a server** &mdash; select the server you want the extension to query for media
 
 ----
 
