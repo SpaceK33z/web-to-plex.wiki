@@ -1,4 +1,5 @@
-# Web to Plex Settings
+# *Web to Plex Settings*
+# Plex Settings
 > ## Login | Login Settings
 > ### Use this section to provide/obtain a [Plex token](https://support.plex.tv/hc/en-us/articles/204059436-Finding-your-account-token-X-Plex-Token), and determine which server to get data from.
 
