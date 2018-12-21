@@ -1,4 +1,4 @@
-# Plex Settings
+# Web to Plex Settings
 > ## Login | Login Settings
 > ### Use this section to provide/obtain a [Plex token](https://support.plex.tv/hc/en-us/articles/204059436-Finding-your-account-token-X-Plex-Token), and determine which server to get data from.
 
@@ -126,4 +126,4 @@ You can either:
 > ### Use this section to control the extension's data
 
 - **Configuration Data** &mdash; use this to backup/restore your current configuration of the extension (excluding cached searches)
-- **Local Search Cache** &mdash; use this to erase your cached searches (found media information such as correct date, ID, etc.)
+- **Local Search Cache** &mdash; use this to erase your cached searches (found media information such as correct dates, IDs, etc.)
