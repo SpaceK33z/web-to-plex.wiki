@@ -127,4 +127,3 @@ You can either:
 
 - **Configuration Data** &mdash; use this to backup/restore your current configuration of the extension (excluding cached searches)
 - **Local Search Cache** &mdash; use this to erase your cached searches (found media information such as correct date, ID, etc.)
-
