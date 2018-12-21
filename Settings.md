@@ -66,7 +66,7 @@ You can either:
 > ## CouchPotato | Connection Settings
 > ### Use this section to setup your CouchPotato connection.
 
-- **CouchPotato URL** &mdash; the URL for your Sonarr server (usually on port `8989`)
+- **CouchPotato URL** &mdash; the URL for your Sonarr server (usually on port `5050`)
 - **CouchPotato API Key** &mdash; your API Key when connecting to CouchPotato (can be found at `CouchPotato | Settings`)
 - **Username** &mdash; your CouchPotato username
 - **Password** &mdash; your CouchPotato password
