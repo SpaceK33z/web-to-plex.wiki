@@ -108,6 +108,7 @@
   - Google Play Store
   - Google
   - YouTube
+  - Flickmetrix (Cinesift)
 - Utilized the scoring feature from TVDb
 - Added CORS for API searching
 - Added badge support
