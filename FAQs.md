@@ -1,8 +1,9 @@
 ## What do I need to use Web to Plex?
 You will need:
-  - Google Chrome, Google Chromium (*nix machines), or Mozilla Firefox.
-  - A valid [Plex](https://plex.tv/) account and functioning server.
-  - *At least one valid NZB media manager* (**recommended**):
+  - Google Chrome (Chromium on *nix machines), or Mozilla Firefox
+    - Safari support is projected for *June 2019* or later
+  - A valid [Plex](https://plex.tv/) account and functioning server (**recommended**)
+  - At least one valid NZB media manager (**recommended**):
     - [Radarr](http://radarr.video/)
     - [Sonarr](https://sonarr.tv/)
     - [Watcher](https://nosmokingbandit.github.io/)
@@ -20,9 +21,9 @@ If you still can't seem to find your plex token, then please use an alternative 
 Please be sure to fill out the options page and **press the save button** at the end of the page.
 
 ## I filled out the options, but it still doesn't work (`Mixed Content` Error)
-For the URLs you've entered, be sure to include `HTTPS` (if you're allowed) and not `HTTP`. If you're not allowed to use `HTTPS`, then please enable the `Force Secure Connections` option in the Advance settings.
+For the URLs you've entered, be sure to include `HTTPS` (if you're allowed) and not `HTTP`. If you're not allowed to use `HTTPS`, then please enable the `Force Secure Connections` option in the **Advance Settings**.
 
-## I filled out the options, but it still doesn't work (on Firefox)
+## I filled out the options, but it still doesn't work (Firefox/Safari)
 Please be sure you're using the **stable** version from your extension store, or directly from [SpaceK33z](https://github.com/SpaceK33z/web-to-plex/). If you're using the version from [Ephellon](https://github.com/Ephellon/web-to-plex/) then you're using the **unstable** version meant for testing on Chrome **only**.
 
 ## Why does the extension ask for permission to change site data?
@@ -36,8 +37,9 @@ Your credentials are used only to communicate with that service, i.e. your Couch
 **When sending a request to a service, [Basic Access Authorization](https://wikipedia.org/wiki/Basic_access_authroization) will be used.**
 
 Your credentials are stored according to your browser's settings:
-  - **Chrome/Chromium**: remotely (if enabled) on Google's password servers, or locally (on your device)
+  - **Chrome/Chromium**: remotely (if enabled) on Google's password servers, and/or locally (on your device)
   - **Firefox**: locally (on your device)
+  - **Safari**: remotely (if enabled) on Apple's password servers, and/or locally (on your device)
 
 More information on how your credentials are stored can be found in your browser's settings.
 
@@ -52,6 +54,8 @@ This could be one of many things, but we recommend whitelisting `https://ephello
 
 ## Can I use the extension outside of my browser?
 No. The extension runs entirely within your browser, on your device. The extension only communicates with your NZB manager(s), the supported sites, GitHub (this site) if enabled, and the store (where you installed the extension) for updates.
+
+On Apple devices (running Safari), although an external application is used to install the extension, there aren't any external scripts used by this application.
 
 ## What data is sent to sites I visit?
 Sites (other than **Plex It!**) are never sent any data from this extension. The site's code is modified with a finished button that contains a URL to Plex (if the item is found), or just a button with IDs that the extension uses later.
