@@ -294,7 +294,7 @@
 - Fixed the notifications (`class Notification`)
 - **Added support for YouTube**
 
-## v4.1.0.0 / unreleased
+## v4.1.0.0 / [SpaceK33z@8e9db1](https://github.com/SpaceK33z/web-to-plex/commit/8e9db12e3229ba089c4a31b4fa75e5920899c3bf)
 
 - Removed Flenix's files, no purpose found in keeping them
 - Fixed Rotten Tomatoes' image error
@@ -312,3 +312,4 @@
 - Added support for VRV movies
 - **Added the proxy settings**
   - **Added advance proxy settings**
+- **Added support for Flickmetrix**
