@@ -313,3 +313,5 @@
 - **Added the proxy settings**
   - **Added advance proxy settings**
 - **Added support for Flickmetrix**
+- **Fixed [#64](https://github.com/SpaceK33z/web-to-plex/issues/64)**
+- Fixed major bug changes (no open issue)
