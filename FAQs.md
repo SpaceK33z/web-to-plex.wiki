@@ -13,7 +13,7 @@ You will need:
 ## I can't find my Plex token, what should I do?
 Plex offers a [detailed guide](https://support.plex.tv/hc/en-us/articles/204059436-Finding-your-account-token-X-Plex-Token), explaining where and how you can find your Plex token.
 
-If you still can't seem to find your plex token, then please use an alternative method under **Web to Plex Options | Plex Settings | Login | Login Settings**.
+If you still can't seem to find your plex token, then please use an alternative method under [**Login | Login Settings**](https://github.com/SpaceK33z/web-to-plex/wiki/Settings#login--login-settings).
 
 *Please note that your credentials won't be saved, only your **Plex token**.*
 
@@ -21,7 +21,7 @@ If you still can't seem to find your plex token, then please use an alternative 
 Please be sure to fill out the options page and **press the save button** at the end of the page.
 
 ## I filled out the options, but it still doesn't work (`Mixed Content` Error)
-For the URLs you've entered, be sure to include `HTTPS` (if you're allowed) and not `HTTP`. If you're not allowed to use `HTTPS`, then please enable the `Force Secure Connections` option in the **Advance Settings**.
+For the URLs you've entered, be sure to include `HTTPS` (if you're allowed) and not `HTTP`. If you're not allowed to use `HTTPS`, then please enable the `Force Secure Connections` option under [**Connection Settings | Proxy Settings**](https://github.com/SpaceK33z/web-to-plex/wiki/Settings#connection-settings--proxy-settings).
 
 ## I filled out the options, but it still doesn't work (Firefox/Safari)
 Please be sure you're using the **stable** version from your extension store, or directly from [SpaceK33z](https://github.com/SpaceK33z/web-to-plex/). If you're using the version from [Ephellon](https://github.com/Ephellon/web-to-plex/) then you're using the **unstable** version meant for testing on Chrome **only**.
@@ -63,6 +63,6 @@ Sites (other than **Plex It!**) are never sent any data from this extension. The
 **Plex It!** is sent the same information above, as well as the item's image (if available) once the "add to Plex It!" button is pressed by the user.
 
 ## What if I visit a site that's not on the supported list?
-Sites not approved for full implementation can be found under the **Advance Settings** section of the options page. If the site isn't on that list either, Web to Plex doesn't bother running on that site.
+Sites not approved for full implementation can be found under the [**Plugins | Experimental Sites**](https://github.com/SpaceK33z/web-to-plex/wiki/Settings#plugins--experimental-sites) section of the options page. If the site isn't on that list either, Web to Plex doesn't bother running on that site.
 
 Sites that are on this second list must be enabled by the user before they will work.
