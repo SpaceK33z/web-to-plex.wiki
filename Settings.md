@@ -81,6 +81,8 @@ You can either:
 
 *Each site is disabled by default, and may change support without notice.*
 
+----
+
 > ## Site Settings | Default Sites
 > ### Use this section to enable/disable supported sites
 
