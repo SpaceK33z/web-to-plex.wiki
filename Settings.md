@@ -76,10 +76,15 @@ You can either:
 ----
 
 # Other Settings
-> ## Plugins | Experimental Sites
+> ## Site Settings | Experimental Sites
 > ### Use this section to enable/disable experimentally supported sites
 
 *Each site is disabled by default, and may change support without notice.*
+
+> ## Site Settings | Default Sites
+> ### Use this section to enable/disable supported sites
+
+*Each site is enabled by default, and may change support without notice.*
 
 ----
 
