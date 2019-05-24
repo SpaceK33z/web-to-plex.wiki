@@ -107,7 +107,7 @@ You can either:
 
 ----
 
-> ## Advance Settings | List Options
+> ## Media Settings
 > ### Use this section to control how the extension handles lists of items
 
 - **AutoGrab** &mdash; should the extension ask before downloading multiple items, or not?
@@ -115,7 +115,7 @@ You can either:
 
 ----
 
-> ## Advance Settings | Search Options
+> ## Search Settings
 > ### Use this section to control how the extension searches for media
 
 - **Loose Searching** &mdash; if enabled the extension will attempt to match media using [RegExps](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp) when it has exhausted all other search methods
