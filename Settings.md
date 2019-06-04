@@ -118,6 +118,14 @@ You can either:
 
 ----
 
+> ## Notification Settings
+> ### Use this section to control notifications from the extension
+
+- **Ignore Found Items** &mdash; if enabled, items returned as "already exists" (or similar) will be ignored
+- **Ignore Repetitive Notifications** &mdash; if enabled, all but the first notification marked as `info` (grey) will be ignored
+
+----
+
 > ## Search Settings
 > ### Use this section to control how the extension searches for media
 
