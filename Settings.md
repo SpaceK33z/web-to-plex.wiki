@@ -147,3 +147,11 @@ You can either:
 
 - **Configuration Data** &mdash; use this to backup/restore your current configuration of the extension (excluding cached searches)
 - **Local Search Cache** &mdash; use this to erase your cached searches (found media information such as correct dates, IDs, etc.)
+
+----
+
+> ## Advance Settings | Developer Options
+> ### Use this section to control developer options
+> *This section may cause data loss!*
+
+- **Developer Mode** &mdash; use this to enable/disable developer mode. Enabling this will log all errors, warnings, and miscellaneous messages for the user to view and/or interact with
