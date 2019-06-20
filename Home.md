@@ -17,7 +17,13 @@ Optionally, you can configure NZB Manager (see support table) in the extension's
 | [CouchPotato](https://couchpota.to/)            | ✔             | ✔              | ❌
 | [Radarr](https://radarr.video/)                 | ✔             | ❌             | ✔
 | [Sonarr](https://sonarr.tv/)                    | ❌            | ✔              | ✔
-| [Ombi](https://ombi.io/)                        | ✔             | ✔              | ✔
+| [Ombi](https://ombi.io/)                        | ❔             | ❔              | ✔
+
+### Key
+
+| ✔ | ❌ | ❔ |
+| - | - | - |
+| yes | no | yes <sup>(with help)</sup> |
 
 ----
 
