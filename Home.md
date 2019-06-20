@@ -12,12 +12,12 @@ Optionally, you can configure NZB Manager (see support table) in the extension's
 
 ## Supported Managers
 | Manager                                         | Movie Support | TV Show Support | Searchable
-| ----------------------------------------------- | ------------- | --------------- | ----------
-| [Watcher 3](https://nosmokingbandit.github.io/) | Yes           |                 |
-| [CouchPotato](https://couchpota.to/)            | Yes           | Yes             |
-| [Radarr](https://radarr.video/)                 | Yes           |                 | Yes
-| [Sonarr](https://sonarr.tv/)                    |               | Yes             | Yes
-| [Ombi](https://ombi.io/)                        | Yes           | Yes             | Yes
+| ----------------------------------------------- |:-------------:|:---------------:|:----------:
+| [Watcher 3](https://nosmokingbandit.github.io/) | ✔             | ❌             | ❌
+| [CouchPotato](https://couchpota.to/)            | ✔             | ✔              | ❌
+| [Radarr](https://radarr.video/)                 | ✔             | ❌             | ✔
+| [Sonarr](https://sonarr.tv/)                    | ❌            | ✔              | ✔
+| [Ombi](https://ombi.io/)                        | ✔             | ✔              | ✔
 
 ----
 
