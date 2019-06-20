@@ -109,6 +109,9 @@
   - Google
   - YouTube
   - Flickmetrix (Cinesift)
+  - JustWatch
+  - MovieMeter
+  - Allocine
 - Utilized the scoring feature from TVDb
 - Added CORS for API searching
 - Added badge support
