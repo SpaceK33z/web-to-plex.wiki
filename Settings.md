@@ -1,7 +1,7 @@
 # *Web to Plex Settings*
 # Plex Settings
 > ## Login | Login Settings
-> ### Use this section to provide/obtain a [Plex token](https://support.plex.tv/hc/en-us/articles/204059436-Finding-your-account-token-X-Plex-Token), and determine which server to get data from.
+> **Use this section to provide/obtain a [Plex token](https://support.plex.tv/hc/en-us/articles/204059436-Finding-your-account-token-X-Plex-Token), and determine which server to get data from.**
 
 You can either:
 1. **Use your Plex token** &mdash; provide a Plex token 
@@ -14,7 +14,7 @@ You can either:
 ----
 
 > ## Login | Advance
-> ### Use this section to define advance settings for your Plex server.
+> **Use this section to define advance settings for your Plex server.**
 
 - **Plex Server URL** &mdash; this address will be used to communicate with Plex (e.g. `http://localhost:32400/`)
 
@@ -22,7 +22,7 @@ You can either:
 
 # Manager Settings
 > ## Ombi | Connection Settings
-> ### Use this section to setup your Ombi connection.
+> **Use this section to setup your Ombi connection.**
 
 - **Ombi URL** &mdash; the URL for your Ombi server (usually on port `5000`)
 - **Ombi API Key** &mdash; your API Key when connecting to Ombi (can be found at `Ombi | Settings | Ombi`; ask your admin for help if you can't find it)
@@ -30,7 +30,7 @@ You can either:
 ----
 
 > ## Watcher | Connection Settings
-> ### Use this section to setup your Watcher connection.
+> **Use this section to setup your Watcher connection.**
 
 - **Watcher URL** &mdash; the URL for your Watcher server (usually on port `9090`)
 - **Watcher API Key** &mdash; your API Key when connecting to Watcher (can be found at `Watcher | Settings | Server`)
@@ -42,7 +42,7 @@ You can either:
 ----
 
 > ## Radarr | Connection Settings
-> ### Use this section to setup your Radarr connection.
+> **Use this section to setup your Radarr connection.**
 
 - **Radarr URL** &mdash; the URL for your Radarr server (usually on port `7878`)
 - **Radarr API Key** &mdash; your API Key when connecting to Radarr (can be found at `Radarr | Settings | General`; enable `Show advanced`)
@@ -54,7 +54,7 @@ You can either:
 ----
 
 > ## Sonarr | Connection Settings
-> ### Use this section to setup your Sonarr connection.
+> **Use this section to setup your Sonarr connection.**
 
 - **Sonarr URL** &mdash; the URL for your Sonarr server (usually on port `8989`)
 - **Sonarr API Key** &mdash; your API Key when connecting to Sonarr (can be found at `Sonarr | Settings | General`; enable `Show advanced`)
@@ -66,7 +66,7 @@ You can either:
 ----
 
 > ## CouchPotato | Connection Settings
-> ### Use this section to setup your CouchPotato connection.
+> **Use this section to setup your CouchPotato connection.**
 
 - **CouchPotato URL** &mdash; the URL for your CouchPotato server (usually on port `5050`)
 - **CouchPotato API Key** &mdash; your API Key when connecting to CouchPotato (can be found at `CouchPotato | Settings`)
@@ -77,21 +77,21 @@ You can either:
 
 # Other Settings
 > ## Site Settings | Experimental Sites
-> ### Use this section to enable/disable experimentally supported sites
+> **Use this section to enable/disable experimentally supported sites**
 
 *Each site is disabled by default, and may change support without notice.*
 
 ----
 
 > ## Site Settings | Default Sites
-> ### Use this section to enable/disable supported sites
+> **Use this section to enable/disable supported sites**
 
 *Each site is enabled by default, and may change support without notice.*
 
 ----
 
 > ## Connection Settings | Proxy Settings
-> ### Use this section to control the extension's proxy connection settings
+> **Use this section to control the extension's proxy connection settings**
 
 - **Force Secure Connections** &mdash; forces all insecure (HTTP) connections to be proxied through HTTPS.
 - **Proxy URL & Syntax** &mdash; specify the proxy URL (and syntax) to use
@@ -108,7 +108,7 @@ You can either:
 ----
 
 > ## Media Settings
-> ### Use this section to control how the extension handles lists of items
+> **Use this section to control how the extension handles lists of items**
 
 - **AutoGrab** &mdash; should the extension ask before downloading multiple items, or not?
 - **Maximum AutoGrabs** &mdash; if **AutoGrab** is set to continue without the user's permission, how many items are allowed before requiring permission? The absolute maximum is `100`
@@ -119,7 +119,7 @@ You can either:
 ----
 
 > ## Notification Settings
-> ### Use this section to control notifications from the extension
+> **Use this section to control notifications from the extension**
 
 - **Ignore Found Items** &mdash; if enabled, items returned as "already exists" (or similar) will be ignored
 - **Ignore Repetitive Notifications** &mdash; if enabled, all but the first notification marked as `info` (grey) will be ignored
@@ -127,7 +127,7 @@ You can either:
 ----
 
 > ## Search Settings
-> ### Use this section to control how the extension searches for media
+> **Use this section to control how the extension searches for media**
 
 - **Loose Searching** &mdash; if enabled the extension will attempt to match media using [RegExps](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp) when it has exhausted all other search methods
   - **Searching Sensitivity** &mdash; if **Loose Searching** is enabled, how strict should the match be before being accepted?
@@ -136,14 +136,14 @@ You can either:
 ----
 
 > ## Advance Settings | API Keys
-> ### Use this section to define extra API Keys
+> **Use this section to define extra API Keys**
 
 *Each API Key may not even be used, or may be used in place of the default key.*
 
 ----
 
 > ## Advance Settings | Data Handling
-> ### Use this section to control the extension's data
+> **Use this section to control the extension's data**
 
 - **Configuration Data** &mdash; use this to backup/restore your current configuration of the extension (excluding cached searches)
 - **Local Search Cache** &mdash; use this to erase your cached searches (found media information such as correct dates, IDs, etc.)
@@ -151,7 +151,7 @@ You can either:
 ----
 
 > ## Advance Settings | Developer Options
-> ### Use this section to control developer options
+> **Use this section to control developer options**
 > *This section may cause data loss!*
 
 - **Developer Mode** &mdash; use this to enable/disable developer mode. Enabling this will log all errors, warnings, and miscellaneous messages for the user to view and/or interact with
