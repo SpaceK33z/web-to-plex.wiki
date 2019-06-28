@@ -318,3 +318,4 @@
 - Changed overall layout
 - **Added Plugins.js**
 - **Added support for JustWatch, Allocine, and MovieMeter**
+- [More...](https://github.com/SpaceK33z/web-to-plex/issues/74)
