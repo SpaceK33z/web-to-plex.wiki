@@ -90,7 +90,7 @@ The sites used as search engines (IMDb, TMDb, and TVDb) will automatically creat
 28. [Allociné](https://www.allocine.fr/)
 29. [MovieMeter](https://www.moviemeter.nl/)
 30. [JustWatch](https://justwatch.com/)
-31. [Vumoo](https://vumoo.to/)
+31. [Vumoo](https://vumoo.to/)<sup>1</sup>
 
 *Notes*
 
