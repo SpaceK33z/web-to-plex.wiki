@@ -85,6 +85,7 @@ The sites used as search engines (IMDb, TMDb, and TVDb) will automatically creat
 23. [Toloka](https://toloka.to/)<sup>6</sup>
 24. [Shana Project](https://www.shanaproject.com/)<sup>6</sup>
 25. [My Anime List](https://myanimelist.com/)<sup>6</sup>
+26 [My Shows](https://en.myshows.me/)
 26. [YouTube](https://youtube.com/)
 27. [Flickmetrix (Cinesift)](https://flickmetrix.com/)
 28. [Allociné](https://www.allocine.fr/)
