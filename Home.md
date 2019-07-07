@@ -18,12 +18,13 @@ Optionally, you can configure NZB Manager (see support table) in the extension's
 | [Radarr](https://radarr.video/)                 | ✔             | ❌             | ✔
 | [Sonarr](https://sonarr.tv/)                    | ❌            | ✔              | ✔
 | [Ombi](https://ombi.io/)                        | ❔             | ❔              | ✔
+| [Medusa](https://pymedusa.com/)                 | ❌            | ✔              | ✔
 
 ### Key
 
 | ✔ | ❌ | ❔ |
 | - | - | - |
-| yes | no | yes <sup>(with help)</sup> |
+| yes | no | yes (with help) |
 
 ----
 
@@ -89,6 +90,7 @@ The sites used as search engines (IMDb, TMDb, and TVDb) will automatically creat
 28. [Allociné](https://www.allocine.fr/)
 29. [MovieMeter](https://www.moviemeter.nl/)
 30. [JustWatch](https://justwatch.com/)
+31. [Vumoo](https://vumoo.to/)
 
 *Notes*
 
