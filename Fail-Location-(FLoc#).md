@@ -2,6 +2,6 @@
 
 # Fail Locations (Folder, File, Section, Statement, Operation)
 
-> "line 1439 for options/.js failed to add the event listener"
+> Example error: "line 1439 for options/index.js failed to add the event listener"
 
-> Fail location could be `OJH-00` (**O**ptions/index.**J**s:**1439 (Helpers)** `$('#json_get').addEventListener('click', event => ...)`)
+> Fail location could be `OJ-1439/0` (**O**ptions/index.**J**s:**1439** Col **0**: `$('#json_get').addEventListener('click', event => ...)`)
