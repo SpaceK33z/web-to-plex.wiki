@@ -128,9 +128,11 @@
   - Radarr
   - Sonarr
   - Ombi
+  - Medusa
 - **Added support for Sonarr** (see [#14](https://github.com/SpaceK33z/web-to-plex/issues/14))
 - **Added support for Watcher 3** (see [#24](https://github.com/SpaceK33z/web-to-plex/issues/24))
 - **Added Ombi support** (see [#16](https://github.com/SpaceK33z/web-to-plex/issues/16))
+- **Added Medusa support** (see [#14](https://github.com/SpaceK33z/web-to-plex/issues/14))
 - **Added better support for lists** (see [#62](https://github.com/SpaceK33z/web-to-plex/issues/62))
 - **Added proxy settings** (see [#64](https://github.com/SpaceK33z/web-to-plex/issues/64))
 - Added the option of enabling/disabling individual managers
