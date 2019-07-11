@@ -318,4 +318,10 @@
 - Changed overall layout
 - **Added Plugins.js**
 - **Added support for JustWatch, Allocine, and MovieMeter**
-- [More...](https://github.com/SpaceK33z/web-to-plex/issues/74)
+
+## v4.2.0.0 / [SpaceK33z@d991f36](https://github.com/SpaceK33z/web-to-plex/commit/d991f361dd06071d16791ccad6f866c32a2760de)
+
+- **Added Medusa support**
+- **Added support for Vumoo, Tubi, and GoStream (again)**
+
+> ### [More...](https://github.com/SpaceK33z/web-to-plex/issues/74)
