@@ -59,7 +59,7 @@ String: $1 [blame $3](https://github.com/SpaceK33z/web-to-plex/issues/new?assign
 | `Q$`       | Required    | /options/index.js | [blame index.js](https://github.com/SpaceK33z/web-to-plex/issues/new?assignees=&labels=bug%2C+enhancement&template=bug_report.md&title=Issue%3A+%5BSomething+Broke%5D@Q$) |
 | `Q0L`      | Required    | /options/lodash.min.js | [blame min.js](https://github.com/SpaceK33z/web-to-plex/issues/new?assignees=&labels=bug%2C+enhancement&template=bug_report.md&title=Issue%3A+%5BSomething+Broke%5D@Q0L) |
 | `Q0X`      | Required    | /options/xml.js | [blame xml.js](https://github.com/SpaceK33z/web-to-plex/issues/new?assignees=&labels=bug%2C+enhancement&template=bug_report.md&title=Issue%3A+%5BSomething+Broke%5D@Q0X) |
-| __QT#__    |             | __/options/test |
+| __QT#__    |             | __/options/test__ |
 | `QT/`      | Required    | /options/test/index.html | [blame index.html](https://github.com/SpaceK33z/web-to-plex/issues/new?assignees=&labels=bug%2C+enhancement&template=bug_report.md&title=Issue%3A+%5BSomething+Broke%5D@QT/) |
 | `QT?`      | Required    | /options/test/blank.html | [blame blank.html](https://github.com/SpaceK33z/web-to-plex/issues/new?assignees=&labels=bug%2C+enhancement&template=bug_report.md&title=Issue%3A+%5BSomething+Broke%5D@QT?) |
 | `QT$`      | Required    | /options/test/index.js | [blame index.js](https://github.com/SpaceK33z/web-to-plex/issues/new?assignees=&labels=bug%2C+enhancement&template=bug_report.md&title=Issue%3A+%5BSomething+Broke%5D@QT$) |
