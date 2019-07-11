@@ -13,7 +13,7 @@ You can either:
 
 ----
 
-> ## Login | Advance
+> ## Advance | Plex Server Options
 > **Use this section to define advance settings for your Plex server.**
 
 - **Plex Server URL** &mdash; this address will be used to communicate with Plex (e.g. `http://localhost:32400/`)
@@ -26,6 +26,17 @@ You can either:
 
 - **Ombi URL** &mdash; the URL for your Ombi server (usually on port `5000`)
 - **Ombi API Key** &mdash; your API Key when connecting to Ombi (can be found at `Ombi | Settings | Ombi`; ask your admin for help if you can't find it)
+
+----
+
+> ## CouchPotato | Connection Settings
+> **Use this section to setup your CouchPotato connection.**
+
+- **CouchPotato URL** &mdash; the URL for your CouchPotato server (usually on port `5050`)
+- **CouchPotato API Key** &mdash; your API Key when connecting to CouchPotato (can be found at `CouchPotato | Settings`)
+- **Username** &mdash; your CouchPotato username
+- **Password** &mdash; your CouchPotato password
+- **Enable CouchPotato** &mdash; enables the use of CouchPotato
 
 ----
 
@@ -50,6 +61,18 @@ You can either:
 - **Password** &mdash; your Radarr password
 - **Radarr Storage Path** &mdash; where to save your media
 - **Quality Profile** &mdash; the quality to save your media
+----
+
+> ## Medusa | Connection Settings
+> **Use this section to setup your Medusa connection.**
+
+- **Medusa URL** &mdash; the URL for your Medusa server (usually on port `8081`)
+- **Medusa API Key** &mdash; your API Key when connecting to Medusa (can be found at `Medusa | Settings | General | Interface | Web Interface`)
+- **Username** &mdash; your Medusa (HTTP) username
+- **Password** &mdash; your Medusa (HTTP) password
+- **Medusa Storage Path** &mdash; where to save your media
+- **Quality Profile Type** &mdash; the quality type to save your media (i.e. "Default," "User Defined," "Any," etc.)
+- **Quality Profile** &mdash; the quality to save your media
 
 ----
 
@@ -62,16 +85,6 @@ You can either:
 - **Password** &mdash; your Sonarr password
 - **Sonarr Storage Path** &mdash; where to save your media
 - **Quality Profile** &mdash; the quality to save your media
-
-----
-
-> ## CouchPotato | Connection Settings
-> **Use this section to setup your CouchPotato connection.**
-
-- **CouchPotato URL** &mdash; the URL for your CouchPotato server (usually on port `5050`)
-- **CouchPotato API Key** &mdash; your API Key when connecting to CouchPotato (can be found at `CouchPotato | Settings`)
-- **Username** &mdash; your CouchPotato username
-- **Password** &mdash; your CouchPotato password
 
 ----
 
