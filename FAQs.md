@@ -9,6 +9,7 @@ You will need:
     - [Watcher](https://nosmokingbandit.github.io/)
     - [Couchpotato](https://couchpota.to/)
     - [Ombi](https://ombi.io/)
+    - [Medusa](https://pymedusa.com/)
 
 ## I can't find my Plex token, what should I do?
 Plex offers a [detailed guide](https://support.plex.tv/hc/en-us/articles/204059436-Finding-your-account-token-X-Plex-Token), explaining where and how you can find your Plex token.
