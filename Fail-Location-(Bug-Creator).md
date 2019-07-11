@@ -1,6 +1,6 @@
 <!-- Updating (Atom):
 
-RegExp: (\|\s*`(\w+?)`.+?([\w\-\\]+\.(js|html)) \|)$
+RegExp: (\|\s*`([\w\\\/\$\?]+?)`.+?([\w\-\\]+\.(js|html)) \|)$
 String: $1 [blame $3](https://github.com/SpaceK33z/web-to-plex/issues/new?assignees=&labels=bug%2C+enhancement&template=bug_report.md&title=Issue%3A+%5BSomething+Broke%5D@$2) |
 
 -->
@@ -55,7 +55,7 @@ String: $1 [blame $3](https://github.com/SpaceK33z/web-to-plex/issues/new?assign
 | __D##__    |             | __/download__ |
 | `D0O`      | Optional    | /download/oload.js | [blame oload.js](https://github.com/SpaceK33z/web-to-plex/issues/new?assignees=&labels=bug%2C+enhancement&template=bug_report.md&title=Issue%3A+%5BSomething+Broke%5D@D0O) |
 | __Q##__    |             | __/options__ |
-| `Q/`       | Required    | /options/index.html
+| `Q/`       | Required    | /options/index.html | [blame index.html](https://github.com/SpaceK33z/web-to-plex/issues/new?assignees=&labels=bug%2C+enhancement&template=bug_report.md&title=Issue%3A+%5BSomething+Broke%5D@Q/) |
 | `Q$`       | Required    | /options/index.js | [blame index.js](https://github.com/SpaceK33z/web-to-plex/issues/new?assignees=&labels=bug%2C+enhancement&template=bug_report.md&title=Issue%3A+%5BSomething+Broke%5D@Q$) |
 | `Q0L`      | Required    | /options/lodash.min.js | [blame min.js](https://github.com/SpaceK33z/web-to-plex/issues/new?assignees=&labels=bug%2C+enhancement&template=bug_report.md&title=Issue%3A+%5BSomething+Broke%5D@Q0L) |
 | `Q0X`      | Required    | /options/xml.js | [blame xml.js](https://github.com/SpaceK33z/web-to-plex/issues/new?assignees=&labels=bug%2C+enhancement&template=bug_report.md&title=Issue%3A+%5BSomething+Broke%5D@Q0X) |
