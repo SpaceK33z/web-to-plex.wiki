@@ -92,6 +92,7 @@ The sites used as search engines (IMDb, TMDb, and TVDb) will automatically creat
 30. [MovieMeter](https://www.moviemeter.nl/)
 31. [JustWatch](https://justwatch.com/)
 32. [Vumoo](https://vumoo.to/)<sup>1</sup>
+33. [Web to Plex](https://ephellon.github.io/web.to.plex/)<sup>2/3/4/5</sup>
 
 *Notes*
 
