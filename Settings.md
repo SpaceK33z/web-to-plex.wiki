@@ -3,6 +3,12 @@
 > ## Login | Login Settings
 > **Use this section to provide/obtain a [Plex token](https://support.plex.tv/hc/en-us/articles/204059436-Finding-your-account-token-X-Plex-Token), and determine which server to get data from.**
 
+<details><summary><b>Screenshot</b></summary>
+
+![image](https://user-images.githubusercontent.com/8632548/61466914-5b85b080-a940-11e9-9a43-8e2f55f85539.png)
+
+</details>
+
 You can either:
 1. **Use your Plex token** &mdash; provide a Plex token 
 2. **Login with Plex** &mdash; login with your Plex credentials (they won't be saved, only the token that Plex returns)
@@ -16,6 +22,12 @@ You can either:
 > ## Advance | Plex Server Options
 > **Use this section to define advance settings for your Plex server.**
 
+<details><summary><b>Screenshot</b></summary>
+
+![image](https://user-images.githubusercontent.com/8632548/61466976-76f0bb80-a940-11e9-994e-50e4be1d6ea8.png)
+
+</details>
+
 - **Plex Server URL** &mdash; this address will be used to communicate with Plex (e.g. `http://localhost:32400/`)
 
 ----
@@ -24,6 +36,12 @@ You can either:
 > ## Ombi | Connection Settings
 > **Use this section to setup your Ombi connection.**
 
+<details><summary><b>Screenshot</b></summary>
+
+![image](https://user-images.githubusercontent.com/8632548/61468217-84a74080-a942-11e9-933a-3c0423d8dd3a.png)
+
+</details>
+
 - **Ombi URL** &mdash; the URL for your Ombi server (usually on port `5000`)
 - **Ombi API Key** &mdash; your API Key when connecting to Ombi (can be found at `Ombi | Settings | Ombi`; ask your admin for help if you can't find it)
 
@@ -31,6 +49,12 @@ You can either:
 
 > ## CouchPotato | Connection Settings
 > **Use this section to setup your CouchPotato connection.**
+
+<details><summary><b>Screenshot</b></summary>
+
+![image](https://user-images.githubusercontent.com/8632548/61468478-fb443e00-a942-11e9-9995-78271eabaf5e.png)
+
+</details>
 
 - **CouchPotato URL** &mdash; the URL for your CouchPotato server (usually on port `5050`)
 - **CouchPotato API Key** &mdash; your API Key when connecting to CouchPotato (can be found at `CouchPotato | Settings`)
@@ -42,6 +66,12 @@ You can either:
 
 > ## Watcher | Connection Settings
 > **Use this section to setup your Watcher connection.**
+
+<details><summary><b>Screenshot</b></summary>
+
+![image](https://user-images.githubusercontent.com/8632548/61468519-1020d180-a943-11e9-8e57-b66bb629952d.png)
+
+</details>
 
 - **Watcher URL** &mdash; the URL for your Watcher server (usually on port `9090`)
 - **Watcher API Key** &mdash; your API Key when connecting to Watcher (can be found at `Watcher | Settings | Server`)
@@ -55,6 +85,12 @@ You can either:
 > ## Radarr | Connection Settings
 > **Use this section to setup your Radarr connection.**
 
+<details><summary><b>Screenshot</b></summary>
+
+![image](https://user-images.githubusercontent.com/8632548/61468581-347cae00-a943-11e9-9b83-43ca33607842.png)
+
+</details>
+
 - **Radarr URL** &mdash; the URL for your Radarr server (usually on port `7878`)
 - **Radarr API Key** &mdash; your API Key when connecting to Radarr (can be found at `Radarr | Settings | General`; enable `Show advanced`)
 - **Username** &mdash; your Radarr username
@@ -65,6 +101,12 @@ You can either:
 
 > ## Medusa | Connection Settings
 > **Use this section to setup your Medusa connection.**
+
+<details><summary><b>Screenshot</b></summary>
+
+![image](https://user-images.githubusercontent.com/8632548/61468604-43fbf700-a943-11e9-8534-7dd7f600157b.png)
+
+</details>
 
 - **Medusa URL** &mdash; the URL for your Medusa server (usually on port `8081`)
 - **Medusa API Key** &mdash; your API Key when connecting to Medusa (can be found at `Medusa | Settings | General | Interface | Web Interface`)
@@ -78,6 +120,12 @@ You can either:
 
 > ## Sonarr | Connection Settings
 > **Use this section to setup your Sonarr connection.**
+
+<details><summary><b>Screenshot</b></summary>
+
+![image](https://user-images.githubusercontent.com/8632548/61468662-61c95c00-a943-11e9-84a5-33f4761c3262.png)
+
+</details>
 
 - **Sonarr URL** &mdash; the URL for your Sonarr server (usually on port `8989`)
 - **Sonarr API Key** &mdash; your API Key when connecting to Sonarr (can be found at `Sonarr | Settings | General`; enable `Show advanced`)
@@ -106,6 +154,12 @@ You can either:
 > ## Connection Settings | Proxy Settings
 > **Use this section to control the extension's proxy connection settings**
 
+<details><summary><b>Screenshot</b></summary>
+
+![image](https://user-images.githubusercontent.com/8632548/61467209-d4850800-a940-11e9-8392-54ee75adb2ea.png)
+
+</details>
+
 - **Force Secure Connections** &mdash; forces all insecure (HTTP) connections to be proxied through HTTPS.
 - **Proxy URL & Syntax** &mdash; specify the proxy URL (and syntax) to use
   - `{url}` OR `{raw-url}` &mdash; the URL of the page, without any changes
@@ -123,6 +177,12 @@ You can either:
 > ## Media Settings
 > **Use this section to control how the extension handles lists of items**
 
+<details><summary><b>Screenshot</b></summary>
+
+![image](https://user-images.githubusercontent.com/8632548/61467249-e797d800-a940-11e9-88f3-4c00e7f4c9ec.png)
+
+</details>
+
 - **AutoGrab** &mdash; should the extension ask before downloading multiple items, or not?
 - **Maximum AutoGrabs** &mdash; if **AutoGrab** is set to continue without the user's permission, how many items are allowed before requiring permission? The absolute maximum is `100`
 - **Ignore Found Items** &mdash; when encountering an item already accounted for, should the extension show an error message?
@@ -134,6 +194,12 @@ You can either:
 > ## Notification Settings
 > **Use this section to control notifications from the extension**
 
+<details><summary><b>Screenshot</b></summary>
+
+![image](https://user-images.githubusercontent.com/8632548/61467280-f7172100-a940-11e9-9c50-8f6108b97dfd.png)
+
+</details>
+
 - **Ignore Found Items** &mdash; if enabled, items returned as "already exists" (or similar) will be ignored
 - **Ignore Repetitive Notifications** &mdash; if enabled, all but the first notification marked as `info` (grey) will be ignored
 
@@ -141,6 +207,12 @@ You can either:
 
 > ## Search Settings
 > **Use this section to control how the extension searches for media**
+
+<details><summary><b>Screenshot</b></summary>
+
+![image](https://user-images.githubusercontent.com/8632548/61467309-0302e300-a941-11e9-801f-1447fd769a86.png)
+
+</details>
 
 - **Loose Searching** &mdash; if enabled the extension will attempt to match media using [RegExps](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp) when it has exhausted all other search methods
   - **Searching Sensitivity** &mdash; if **Loose Searching** is enabled, how strict should the match be before being accepted?
