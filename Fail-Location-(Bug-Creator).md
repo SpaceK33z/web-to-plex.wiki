@@ -1,7 +1,7 @@
 <!-- Updating (Atom):
 
-RegExp: (\|\s*`([\w\\\/\$\?]+?)`.+?([\w\-\\]+\.(js|html)) \|)$
-String: $1 [blame $3](https://github.com/SpaceK33z/web-to-plex/issues/new?assignees=&labels=bug%2C+enhancement&template=bug_report.md&title=Issue%3A+%5BSomething+Broke%5D@$2) |
+- RegExp: (\|\s*`([\w\\\/\$\?\-]+?)`.+?([\w\-\\]+\.(js|html)) \|)$
+- String: $1 [blame $3](https://github.com/SpaceK33z/web-to-plex/issues/new?assignees=&labels=bug%2C+enhancement&template=bug_report.md&title=Issue%3A+%5BSomething+Broke%5D@$2) |
 
 -->
  
@@ -60,6 +60,7 @@ String: $1 [blame $3](https://github.com/SpaceK33z/web-to-plex/issues/new?assign
 | `C1V`      | Optional    | [/cloud/vrv.js](/SpaceK33z/web-to-plex/tree/master/src/cloud/vrv.js) | [blame vrv.js](https://github.com/SpaceK33z/web-to-plex/issues/new?assignees=&labels=bug%2C+enhancement&template=bug_report.md&title=Issue%3A+%5BSomething+Broke%5D@C1V) |
 | `C2V`      | Optional    | [/cloud/vudu.js](/SpaceK33z/web-to-plex/tree/master/src/cloud/vudu.js) | [blame vudu.js](https://github.com/SpaceK33z/web-to-plex/issues/new?assignees=&labels=bug%2C+enhancement&template=bug_report.md&title=Issue%3A+%5BSomething+Broke%5D@C2V) |
 | `C3V`      | Optional    | [/cloud/vumoo.js](/SpaceK33z/web-to-plex/tree/master/src/cloud/vumoo.js) | [blame vumoo.js](https://github.com/SpaceK33z/web-to-plex/issues/new?assignees=&labels=bug%2C+enhancement&template=bug_report.md&title=Issue%3A+%5BSomething+Broke%5D@C3V) |
+| `C0W`      | Optional    | [/cloud/webtoplex.js](/SpaceK33z/web-to-plex/tree/master/src/cloud/webtoplex.js) | [blame webtoplex.js](https://github.com/SpaceK33z/web-to-plex/issues/new?assignees=&labels=bug%2C+enhancement&template=bug_report.md&title=Issue%3A+%5BSomething+Broke%5D@C0W) |
 | `C0Y`      | Optional    | [/cloud/youtube.js](/SpaceK33z/web-to-plex/tree/master/src/cloud/youtube.js) | [blame youtube.js](https://github.com/SpaceK33z/web-to-plex/issues/new?assignees=&labels=bug%2C+enhancement&template=bug_report.md&title=Issue%3A+%5BSomething+Broke%5D@C0Y) |
 | __D##__    |             | [__/download__](/SpaceK33z/web-to-plex/tree/master/src/download) |
 | `D0C`      | Optional    | [/download/consistent.js](/SpaceK33z/web-to-plex/tree/master/src/download/consistent.js) | [blame consistent.js](https://github.com/SpaceK33z/web-to-plex/issues/new?assignees=&labels=bug%2C+enhancement&template=bug_report.md&title=Issue%3A+%5BSomething+Broke%5D@D0C) |
@@ -106,6 +107,7 @@ String: $1 [blame $3](https://github.com/SpaceK33z/web-to-plex/issues/new?assign
 | `S1V`      | Required    | [/sites/vrv/index.js](/SpaceK33z/web-to-plex/tree/master/src/sites/vrv/index.js) | [blame index.js](https://github.com/SpaceK33z/web-to-plex/issues/new?assignees=&labels=bug%2C+enhancement&template=bug_report.md&title=Issue%3A+%5BSomething+Broke%5D@S1V) |
 | `S2V`      | Required    | [/sites/vudu/index.js](/SpaceK33z/web-to-plex/tree/master/src/sites/vudu/index.js) | [blame index.js](https://github.com/SpaceK33z/web-to-plex/issues/new?assignees=&labels=bug%2C+enhancement&template=bug_report.md&title=Issue%3A+%5BSomething+Broke%5D@S2V) |
 | `S3V`      | Required    | [/sites/vumoo/index.js](/SpaceK33z/web-to-plex/tree/master/src/sites/vumoo/index.js) | [blame index.js](https://github.com/SpaceK33z/web-to-plex/issues/new?assignees=&labels=bug%2C+enhancement&template=bug_report.md&title=Issue%3A+%5BSomething+Broke%5D@S3V) |
+| `S0W`      | Required    | [/sites/webtoplex/index.js](/SpaceK33z/web-to-plex/tree/master/src/sites/webtoplex/index.js) | [blame index.js](https://github.com/SpaceK33z/web-to-plex/issues/new?assignees=&labels=bug%2C+enhancement&template=bug_report.md&title=Issue%3A+%5BSomething+Broke%5D@S0W) |
 | `S0Y`      | Required    | [/sites/youtube/index.js](/SpaceK33z/web-to-plex/tree/master/src/sites/youtube/index.js) | [blame index.js](https://github.com/SpaceK33z/web-to-plex/issues/new?assignees=&labels=bug%2C+enhancement&template=bug_report.md&title=Issue%3A+%5BSomething+Broke%5D@S0Y) |
 
 </details>
@@ -157,6 +159,7 @@ String: $1 [blame $3](https://github.com/SpaceK33z/web-to-plex/issues/new?assign
 | `C1V`      | Optional    | [/cloud/vrv.js](/SpaceK33z/web-to-plex/tree/beta/src/cloud/vrv.js) | [blame vrv.js](https://github.com/SpaceK33z/web-to-plex/issues/new?assignees=ephellon&labels=beta%2C+bug%2C+enhancement&template=bug_report.md&title=Issue%3A+%5BSomething+Broke%5D@C1V) |
 | `C2V`      | Optional    | [/cloud/vudu.js](/SpaceK33z/web-to-plex/tree/beta/src/cloud/vudu.js) | [blame vudu.js](https://github.com/SpaceK33z/web-to-plex/issues/new?assignees=ephellon&labels=beta%2C+bug%2C+enhancement&template=bug_report.md&title=Issue%3A+%5BSomething+Broke%5D@C2V) |
 | `C3V`      | Optional    | [/cloud/vumoo.js](/SpaceK33z/web-to-plex/tree/beta/src/cloud/vumoo.js) | [blame vumoo.js](https://github.com/SpaceK33z/web-to-plex/issues/new?assignees=ephellon&labels=beta%2C+bug%2C+enhancement&template=bug_report.md&title=Issue%3A+%5BSomething+Broke%5D@C3V) |
+| `C0W`      | Optional    | [/cloud/webtoplex.js](/SpaceK33z/web-to-plex/tree/beta/src/cloud/webtoplex.js) | [blame webtoplex.js](https://github.com/SpaceK33z/web-to-plex/issues/new?assignees=ephellon&labels=beta%2C+bug%2C+enhancement&template=bug_report.md&title=Issue%3A+%5BSomething+Broke%5D@C0W) |
 | `C0Y`      | Optional    | [/cloud/youtube.js](/SpaceK33z/web-to-plex/tree/beta/src/cloud/youtube.js) | [blame youtube.js](https://github.com/SpaceK33z/web-to-plex/issues/new?assignees=ephellon&labels=beta%2C+bug%2C+enhancement&template=bug_report.md&title=Issue%3A+%5BSomething+Broke%5D@C0Y) |
 | __D##__    |             | [__/download__](/SpaceK33z/web-to-plex/tree/beta/src/download) |
 | `D0C`      | Optional    | [/download/consistent.js](/SpaceK33z/web-to-plex/tree/beta/src/download/consistent.js) | [blame consistent.js](https://github.com/SpaceK33z/web-to-plex/issues/new?assignees=ephellon&labels=beta%2C+bug%2C+enhancement&template=bug_report.md&title=Issue%3A+%5BSomething+Broke%5D@D0C) |
@@ -203,6 +206,7 @@ String: $1 [blame $3](https://github.com/SpaceK33z/web-to-plex/issues/new?assign
 | `S1V`      | Required    | [/sites/vrv/index.js](/SpaceK33z/web-to-plex/tree/beta/src/sites/vrv/index.js) | [blame index.js](https://github.com/SpaceK33z/web-to-plex/issues/new?assignees=ephellon&labels=beta%2C+bug%2C+enhancement&template=bug_report.md&title=Issue%3A+%5BSomething+Broke%5D@S1V) |
 | `S2V`      | Required    | [/sites/vudu/index.js](/SpaceK33z/web-to-plex/tree/beta/src/sites/vudu/index.js) | [blame index.js](https://github.com/SpaceK33z/web-to-plex/issues/new?assignees=ephellon&labels=beta%2C+bug%2C+enhancement&template=bug_report.md&title=Issue%3A+%5BSomething+Broke%5D@S2V) |
 | `S3V`      | Required    | [/sites/vumoo/index.js](/SpaceK33z/web-to-plex/tree/beta/src/sites/vumoo/index.js) | [blame index.js](https://github.com/SpaceK33z/web-to-plex/issues/new?assignees=ephellon&labels=beta%2C+bug%2C+enhancement&template=bug_report.md&title=Issue%3A+%5BSomething+Broke%5D@S3V) |
+| `S0W`      | Required    | [/sites/webtoplex/index.js](/SpaceK33z/web-to-plex/tree/beta/src/sites/webtoplex/index.js) | [blame index.js](https://github.com/SpaceK33z/web-to-plex/issues/new?assignees=ephellon&labels=beta%2C+bug%2C+enhancement&template=bug_report.md&title=Issue%3A+%5BSomething+Broke%5D@S0W) |
 | `S0Y`      | Required    | [/sites/youtube/index.js](/SpaceK33z/web-to-plex/tree/beta/src/sites/youtube/index.js) | [blame index.js](https://github.com/SpaceK33z/web-to-plex/issues/new?assignees=ephellon&labels=beta%2C+bug%2C+enhancement&template=bug_report.md&title=Issue%3A+%5BSomething+Broke%5D@S0Y) |
 
 </details>
