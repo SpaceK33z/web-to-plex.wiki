@@ -64,6 +64,6 @@ Sites (other than **Plex It!**) are never sent any data from this extension. The
 **Plex It!** is sent the same information above, as well as the item's image (if available) once the "add to Plex It!" button is pressed by the user.
 
 ## What if I visit a site that's not on the supported list?
-Sites not approved for full implementation can be found under the [**Site Settings | Experimental Sites**](https://github.com/SpaceK33z/web-to-plex/wiki/Settings#plugins--experimental-sites) section of the options page. If the site isn't on that list either, Web to Plex doesn't bother running on that site.
+Sites not approved for full implementation can be found under the [**Site Settings | Experimental Sites**](https://github.com/SpaceK33z/web-to-plex/wiki/Settings#site-settings--experimental-sites) section of the options page. If the site isn't on that list either, Web to Plex doesn't bother running on that site.
 
 Sites that are on this list must be enabled by the user before they will work.
