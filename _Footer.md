@@ -8,4 +8,4 @@ If you're having some trouble with the extension, please see the [Wiki](https://
 If you want to report a bug/problem, please submit:
 
 - [a **Bug Report**](https://github.com/SpaceK33z/web-to-plex/issues/new/choose) for generic errors that can be easily fixed (e.g. a website updated, the scripts are outdated; or, the extension no longer works on a site)
-- [a **Fail Report**](https://github.com/SpaceK33z/web-to-plex/wiki/Fail-Location-(Bug-Creator)) for errors that make the extension unusable (e.g. can't save settings)
+- [a **Fail Report**](https://github.com/SpaceK33z/web-to-plex/issues/new/choose) for errors that make the extension unusable (e.g. can't save settings)
