@@ -4,13 +4,13 @@ You will need:
     - Safari support is projected for *June 2019* or later
   - A valid [Plex](https://plex.tv/) account and functioning server (**recommended**)
   - At least one valid NZB media manager (**recommended**):
-    - [Radarr](http://radarr.video/)
-    - [Sonarr](https://sonarr.tv/)
-    - [Watcher](https://nosmokingbandit.github.io/)
-    - [Couchpotato](https://couchpota.to/)
-    - [Ombi](https://ombi.io/)
-    - [Medusa](https://pymedusa.com/)
-    - [Sick Beard](https://sickbeard.com/)
+    - [Radarr](http://radarr.video/) (movies)
+    - [Sonarr](https://sonarr.tv/) (TV shows)
+    - [Watcher](https://nosmokingbandit.github.io/) (movies)
+    - [Couchpotato](https://couchpota.to/) (movies)
+    - [Ombi](https://ombi.io/) (movies/TV shows)
+    - [Medusa](https://pymedusa.com/) (TV shows)
+    - [Sick Beard](https://sickbeard.com/) (TV shows)
 
 ## I can't find my Plex token, what should I do?
 Plex offers a [detailed guide](https://support.plex.tv/hc/en-us/articles/204059436-Finding-your-account-token-X-Plex-Token), explaining where and how you can find your Plex token.
