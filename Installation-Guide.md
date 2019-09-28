@@ -21,6 +21,7 @@
 2. Follow the prompts to install the extension
 
 ## Safari (**NOT AVAILABLE**)
+1. ...
 
 ----
 
@@ -38,6 +39,7 @@
 5. Click `Install Add-on From File...` and choose the ZIP you downloaded
 
 ## Safari (**NOT AVAILABLE**)
+1. ...
 
 ----
 
