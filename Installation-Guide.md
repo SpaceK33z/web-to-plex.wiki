@@ -1,0 +1,47 @@
+# Installing Web to Plex
+## Online (Extension Store)
+### Chrome/Opera
+- Install the extension via [Chrome Web Store](https://chrome.google.com/webstore/detail/movieo-to-plex/kmcinnefmnkfnmnmijfmbiaflncfifcn)
+
+### Firefox
+- Install the extension via [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/web-to-plex/)
+
+### Safari (**NOT AVAILABLE**)
+- Install the extension via [App Store](#)
+
+----
+
+# Online (CRX/XPI/JAR)
+## Chrome/Opera ([Developer Mode](#enabling-developer-mode) must be enabled)
+1. Download the [CRX](https://github.com/SpaceK33z/web-to-plex/raw/master/src.crx)
+2. Follow the prompts to install the extension
+
+## Firefox
+1. Download the [CRX](https://github.com/SpaceK33z/web-to-plex/raw/master/src.crx)
+2. Follow the prompts to install the extension
+
+## Safari (**NOT AVAILABLE**)
+
+----
+
+# Online (SRC/ZIP)
+## Chrome/Opera ([Developer Mode](#enabling-developer-mode) must be enabled)
+1. Download the [ZIP](https://github.com/SpaceK33z/web-to-plex/raw/master/src.zip)
+2. Unzip the file in a permanent location (the extension is loaded from that location every-time)
+3. Go to [chrome://extensions](#)
+4. In the top left corner, click `Load unpacked` and go to the location you chose
+
+## Firefox
+1. Download the [ZIP](https://github.com/SpaceK33z/web-to-plex/raw/master/src.zip)
+2. Go to [about:addons](#)
+3. Click the gear icon (drop-down menu)
+5. Click `Install Add-on From File...` and choose the ZIP you downloaded
+
+## Safari (**NOT AVAILABLE**)
+
+----
+
+# Enabling Developer Mode
+## Chrome/Opera
+1. Go to [chrome://extensions](#)
+2. In the top right corner, enable `Developer mode`
