@@ -112,6 +112,11 @@
   - JustWatch
   - MovieMeter
   - Allocine
+  - Web to Plex
+  - Indomovie
+  - Kitsu
+  - Redbox
+  - Plex (Plex.tv)
 - Utilized the scoring feature from TVDb
 - Added CORS for API searching
 - Added badge support
