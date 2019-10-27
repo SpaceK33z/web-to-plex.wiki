@@ -2,13 +2,13 @@
 
 ![Examples](https://github.com/SpaceK33z/web-to-plex/blob/master/example.png)
 
-This browser extension searches your [Plex Media Server (PMS)](https://www.plex.tv/downloads/) for matching media on sites like [IMDb](https://imdb.com), letting you immediately open the movie or TV show in Plex, if it is available. If the item isn't found on your PMS, then a download button is added instead.
+This browser extension searches your [Plex Media Server (PMS)](https://www.plex.tv/downloads/) for movies/shows on sites like [IMDb](https://imdb.com), letting you immediately go to the item in Plex, if it is available. If the item isn't found on your Plex Server, then a download button is added instead.
 
 ----
 
 # NZB Managers
 
-Optionally, you can configure NZB Manager (see support table) in the extension's options. After that, you can immediately add a TV show or movie with one click, right from your favorite site.
+Optionally, you can configure your NZB Manager(s) (see support table) in the extension's options. After that, you can immediately add a TV show or movie with one click, right from your favorite site.
 
 ## Supported Managers
 | Manager                                         | Movie Support | TV Show Support | Searchable
@@ -31,7 +31,7 @@ Optionally, you can configure NZB Manager (see support table) in the extension's
 
 ## Features
 ### Easy login
-You can log into Plex using either an access token, your credentials, or Ombi (if setup).
+You can log into Plex using either an access token, your credentials (username/password), or Ombi (if setup).
 
 ### Download (![download icon](https://github.com/SpaceK33z/web-to-plex/blob/master/src/img/16.png))
 On certain sites (denoted with the "download" icon), the user can choose to save/engage media directly, instead of waiting for their NZB manager to find the item.
@@ -102,8 +102,7 @@ The sites used as search engines (IMDb, TMDb, and TVDb) will automatically creat
 
 </details>
 
-<details>
-<summary> <i>Key</i> </summary>
+**_Key_**
 
 - `1` *This site uses the `Right click | Web to Plex | Save as...` feature (file download), or a direct link (usually magnet URL).*
 - `2` *This site has a loading issue, simply refresh the page if the button doesn't appear.*
@@ -111,8 +110,6 @@ The sites used as search engines (IMDb, TMDb, and TVDb) will automatically creat
 - `4` *This site is network intensive (loads slowly). Be patient.*
 - `5` *This site is known to update frequently, support may change without notice.*
 - `6` *This site is only supported via a plugin (enabled in the settings)*
-
-</details>
 
 </article>
 
