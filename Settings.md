@@ -5,7 +5,7 @@
 
 <details><summary><b>Screenshot</b></summary>
 
-![image](https://user-images.githubusercontent.com/8632548/61466914-5b85b080-a940-11e9-9a43-8e2f55f85539.png)
+![image](https://user-images.githubusercontent.com/8632548/68888083-7cd09080-06d7-11ea-8778-647d229c32aa.png)
 
 </details>
 
@@ -24,7 +24,7 @@ You can either:
 
 <details><summary><b>Screenshot</b></summary>
 
-![image](https://user-images.githubusercontent.com/8632548/61466976-76f0bb80-a940-11e9-994e-50e4be1d6ea8.png)
+![image](https://user-images.githubusercontent.com/8632548/68888142-9671d800-06d7-11ea-8496-fae03619b8bf.png)
 
 </details>
 
@@ -38,7 +38,7 @@ You can either:
 
 <details><summary><b>Screenshot</b></summary>
 
-![image](https://user-images.githubusercontent.com/8632548/61468217-84a74080-a942-11e9-933a-3c0423d8dd3a.png)
+![image](https://user-images.githubusercontent.com/8632548/68888177-ad182f00-06d7-11ea-963e-d84cf12da9ab.png)
 
 </details>
 
@@ -47,29 +47,12 @@ You can either:
 
 ----
 
-> ## CouchPotato | Connection Settings
-> **Use this section to setup your CouchPotato connection.**
-
-<details><summary><b>Screenshot</b></summary>
-
-![image](https://user-images.githubusercontent.com/8632548/61468478-fb443e00-a942-11e9-9995-78271eabaf5e.png)
-
-</details>
-
-- **CouchPotato URL** &mdash; the URL for your CouchPotato server (usually on port `5050`)
-- **CouchPotato API Key** &mdash; your API Key when connecting to CouchPotato (can be found at `CouchPotato | Settings`)
-- **Username** &mdash; your CouchPotato username
-- **Password** &mdash; your CouchPotato password
-- **Enable CouchPotato** &mdash; enables the use of CouchPotato
-
-----
-
 > ## Watcher | Connection Settings
 > **Use this section to setup your Watcher connection.**
 
 <details><summary><b>Screenshot</b></summary>
 
-![image](https://user-images.githubusercontent.com/8632548/61468519-1020d180-a943-11e9-8e57-b66bb629952d.png)
+![image](https://user-images.githubusercontent.com/8632548/68888196-b73a2d80-06d7-11ea-9e61-7d7e2cfe9ca7.png)
 
 </details>
 
@@ -87,7 +70,7 @@ You can either:
 
 <details><summary><b>Screenshot</b></summary>
 
-![image](https://user-images.githubusercontent.com/8632548/61468581-347cae00-a943-11e9-9b83-43ca33607842.png)
+![image](https://user-images.githubusercontent.com/8632548/68888230-c5884980-06d7-11ea-9986-1f6e99f989ae.png)
 
 </details>
 
@@ -97,6 +80,24 @@ You can either:
 - **Password** &mdash; your Radarr password
 - **Radarr Storage Path** &mdash; where to save your media
 - **Quality Profile** &mdash; the quality to save your media
+
+----
+
+> ## CouchPotato | Connection Settings
+> **Use this section to setup your CouchPotato connection.**
+
+<details><summary><b>Screenshot</b></summary>
+
+![image](https://user-images.githubusercontent.com/8632548/68888241-ca4cfd80-06d7-11ea-9ccd-11833ee5dcd9.png)
+
+</details>
+
+- **CouchPotato URL** &mdash; the URL for your CouchPotato server (usually on port `5050`)
+- **CouchPotato API Key** &mdash; your API Key when connecting to CouchPotato (can be found at `CouchPotato | Settings`)
+- **Username** &mdash; your CouchPotato username
+- **Password** &mdash; your CouchPotato password
+- **Enable CouchPotato** &mdash; enables the use of CouchPotato
+
 ----
 
 > ## Medusa | Connection Settings
@@ -104,7 +105,7 @@ You can either:
 
 <details><summary><b>Screenshot</b></summary>
 
-![image](https://user-images.githubusercontent.com/8632548/61468604-43fbf700-a943-11e9-8534-7dd7f600157b.png)
+![image](https://user-images.githubusercontent.com/8632548/68888263-d20ca200-06d7-11ea-96f3-318754915c34.png)
 
 </details>
 
@@ -123,7 +124,7 @@ You can either:
 
 <details><summary><b>Screenshot</b></summary>
 
-![image](https://user-images.githubusercontent.com/8632548/61468662-61c95c00-a943-11e9-84a5-33f4761c3262.png)
+![image](https://user-images.githubusercontent.com/8632548/68888282-dafd7380-06d7-11ea-8d08-2cd61a233538.png)
 
 </details>
 
@@ -141,7 +142,7 @@ You can either:
 
 <details><summary><b>Screenshot</b></summary>
 
-![image](https://user-images.githubusercontent.com/8632548/65378086-0c763780-dc71-11e9-9a7a-155de342bbbe.png)
+![image](https://user-images.githubusercontent.com/8632548/68888290-df299100-06d7-11ea-9a97-8ce77c21ff87.png)
 
 </details>
 
@@ -182,7 +183,7 @@ You can either:
 
 <details><summary><b>Screenshot</b></summary>
 
-![image](https://user-images.githubusercontent.com/8632548/61467209-d4850800-a940-11e9-8392-54ee75adb2ea.png)
+![image](https://user-images.githubusercontent.com/8632548/68888329-fb2d3280-06d7-11ea-8116-d3848d1e47af.png)
 
 </details>
 
@@ -205,7 +206,7 @@ You can either:
 
 <details><summary><b>Screenshot</b></summary>
 
-![image](https://user-images.githubusercontent.com/8632548/61467249-e797d800-a940-11e9-88f3-4c00e7f4c9ec.png)
+![image](https://user-images.githubusercontent.com/8632548/68888364-084a2180-06d8-11ea-8e51-3dcc08488536.png)
 
 </details>
 
@@ -222,7 +223,7 @@ You can either:
 
 <details><summary><b>Screenshot</b></summary>
 
-![image](https://user-images.githubusercontent.com/8632548/61467280-f7172100-a940-11e9-9c50-8f6108b97dfd.png)
+![image](https://user-images.githubusercontent.com/8632548/68888372-0c763f00-06d8-11ea-9bb6-5991eb6ece29.png)
 
 </details>
 
@@ -236,7 +237,7 @@ You can either:
 
 <details><summary><b>Screenshot</b></summary>
 
-![image](https://user-images.githubusercontent.com/8632548/61467309-0302e300-a941-11e9-801f-1447fd769a86.png)
+![image](https://user-images.githubusercontent.com/8632548/68888384-11d38980-06d8-11ea-9704-5d98fedeb258.png)
 
 </details>
 
