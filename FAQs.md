@@ -62,7 +62,7 @@ On Apple devices (running Safari), although an external application is used to i
 ## What data is sent to sites I visit?
 Sites (other than **Plex It!**) are never sent any data from this extension. The site's code is modified with a finished button that contains a URL to Plex (if the item is found), or just a button with IDs that the extension uses later.
 
-**Plex It!** is sent the same information above, as well as the item's image (if available) once the "add to Plex It!" button is pressed to the user.
+**Plex It!** is sent the same information above, as well as the item's image (if available) once the "add to Plex It!" button is pressed by the user.
 
 ## What if I visit a site that's not on the supported list?
 Sites not approved for full implementation can be found under the [**Site Settings | Experimental Sites**](https://github.com/SpaceK33z/web-to-plex/wiki/Settings#site-settings--experimental-sites) section of the options page. If the site isn't on that list either, Web to Plex doesn't bother running.
