@@ -198,6 +198,7 @@ You can either:
   - `Header=@property` (allows basic parsing of objects, where `@` represents `top`/`window`)
     - e.g. `Origin=@location.origin` (`https://github.com`)
   - `Header=@{...}` &mdash; returns the same values as the **Proxy URL & Syntax** section
+- **Native Proxy Settings** &mdash; your computer's network settings (Windows only)
 
 ----
 
