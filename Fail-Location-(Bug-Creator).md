@@ -17,7 +17,7 @@
 ----
 
 <details>
-<summary>Stable Version (<code>:master</code> branch)</summary>
+<summary>Stable Version &mdash; <code>SpaceK33z:<strong>master</strong></code></summary>
 
 | Identifier | Script Type | Literal Location | Blame Link (New Issue) |
 | ---------- | ----------- | ---------------- | ---- |
@@ -125,7 +125,7 @@
 --------------------------------------------------------------------------------------------------------------------------
 
 <details>
-<summary>Beta Version (<code>:beta</code> branch)</summary>
+<summary>Beta Version &mdash; <code>SpaceK33z:<strong>beta-branch</strong></code></summary>
 
 | Identifier | Script Type | Literal Location | Blame Link (New Issue) |
 | ---------- | ----------- | ---------------- | ---- |
