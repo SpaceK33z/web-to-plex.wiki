@@ -238,7 +238,7 @@
 - Added `/people` to Trakt's "Watch Now" link feature
   - v3.0.0.0
 
-## v4.0 / [SpaceK33z@eb1b151](https://github.com/SpaceK33z/web-to-plex/commit/eb1b151eece7f6bec01ae2091b6eb5ecff2ee7c1)
+## v4.0 / [SpaceK33z@35e26b0](https://github.com/SpaceK33z/web-to-plex/commit/35e26b071792b8dd619cbce50b686dc1ae9557e4)
 
 - **Complete overhaul of button UI/UX**
     - Instead of individual buttons and locations, there is a single location (bottom left)
