@@ -238,7 +238,7 @@
 - Added `/people` to Trakt's "Watch Now" link feature
   - v3.0.0.0
 
-## v4.0.0.0 / [SpaceK33z@4aaea32](https://github.com/SpaceK33z/web-to-plex/commit/4aaea32034a6a753db6152fbabad76060e7f1420)
+## v4.0 / [SpaceK33z@eb1b151](https://github.com/SpaceK33z/web-to-plex/commit/eb1b151eece7f6bec01ae2091b6eb5ecff2ee7c1)
 
 - **Complete overhaul of button UI/UX**
     - Instead of individual buttons and locations, there is a single location (bottom left)
@@ -318,9 +318,6 @@
 - Changed overall layout
 - **Added Plugins.js**
 - **Added support for JustWatch, Allocine, and MovieMeter**
-
-## v4.2.0.0 / [SpaceK33z@d991f36](https://github.com/SpaceK33z/web-to-plex/commit/d991f361dd06071d16791ccad6f866c32a2760de)
-
 - **Added Medusa support**
 - **Added support for Vumoo, Tubi, and GoStream (again)**
 
