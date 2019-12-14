@@ -294,7 +294,7 @@
 - Fixed the notifications (`class Notification`)
 - **Added support for YouTube**
 
-## v4.1.0.0 / [SpaceK33z@8e9db1](https://github.com/SpaceK33z/web-to-plex/commit/91ab7161b08e8eef48ba656579b25e37e156217d)
+## v4.1 / [SpaceK33z@91ab716](https://github.com/SpaceK33z/web-to-plex/commit/91ab7161b08e8eef48ba656579b25e37e156217d)
 
 - Removed Flenix's files, no purpose found in keeping them
 - Fixed Rotten Tomatoes' image error
