@@ -238,7 +238,7 @@
 - Added `/people` to Trakt's "Watch Now" link feature
   - v3.0.0.0
 
-## v4.0 / [SpaceK33z@91ab716](https://github.com/SpaceK33z/web-to-plex/commit/91ab7161b08e8eef48ba656579b25e37e156217d)
+## v4.0 / [SpaceK33z@35e26b0](https://github.com/SpaceK33z/web-to-plex/commit/35e26b071792b8dd619cbce50b686dc1ae9557e4)
 
 - **Complete overhaul of button UI/UX**
     - Instead of individual buttons and locations, there is a single location (bottom left)
@@ -294,7 +294,7 @@
 - Fixed the notifications (`class Notification`)
 - **Added support for YouTube**
 
-## v4.1.0.0 / [SpaceK33z@8e9db1](https://github.com/SpaceK33z/web-to-plex/commit/8e9db12e3229ba089c4a31b4fa75e5920899c3bf)
+## v4.1.0.0 / [SpaceK33z@8e9db1](https://github.com/SpaceK33z/web-to-plex/commit/91ab7161b08e8eef48ba656579b25e37e156217d)
 
 - Removed Flenix's files, no purpose found in keeping them
 - Fixed Rotten Tomatoes' image error
