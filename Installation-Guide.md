@@ -11,7 +11,7 @@
 
 ----
 
-# Online (CRX/XPI/JAR) &mdash; Stable
+# Online (CRX/XPI/JAR) &mdash; Stable (`latest`)
 ## Chrome/Opera ([Developer Mode](#enabling-developer-mode) must be enabled)
 1. Download the [CRX](https://github.com/SpaceK33z/web-to-plex/raw/master/src.crx)
 2. Follow the prompts to install the extension
@@ -25,7 +25,7 @@
 
 ----
 
-# Online (ZIP) &mdash; BETA
+# Online (ZIP) &mdash; BETA (`latest`)
 ## Chrome/Opera ([Developer Mode](#enabling-developer-mode) must be enabled)
 1. Download [src.zip](https://github.com/SpaceK33z/web-to-plex/raw/beta-branch/src.zip)
 2. Unzip the file in a permanent location (the extension is loaded from that location every-time)
