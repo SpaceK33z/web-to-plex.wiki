@@ -11,7 +11,7 @@
 
 ----
 
-# Online (CRX/XPI/JAR) &mdash; Stable/BETA
+# Online (CRX/XPI/JAR) &mdash; Stable
 ## Chrome/Opera ([Developer Mode](#enabling-developer-mode) must be enabled)
 1. Download the [CRX](https://github.com/SpaceK33z/web-to-plex/raw/master/src.crx)
 2. Follow the prompts to install the extension
@@ -25,15 +25,15 @@
 
 ----
 
-# Online (ZIP) &mdash; Stable/BETA
+# Online (ZIP) &mdash; BETA
 ## Chrome/Opera ([Developer Mode](#enabling-developer-mode) must be enabled)
-1. Download [src.zip](https://github.com/SpaceK33z/web-to-plex/raw/master/src.zip)
+1. Download [src.zip](https://github.com/SpaceK33z/web-to-plex/raw/beta-branch/src.zip)
 2. Unzip the file in a permanent location (the extension is loaded from that location every-time)
 3. Go to [chrome://extensions](#)
 4. In the top left corner, click `Load unpacked` and go to the location you chose
 
 ## Firefox
-1. Download [moz.zip](https://github.com/SpaceK33z/web-to-plex/raw/master/moz.zip)
+1. Download [moz.zip](https://github.com/SpaceK33z/web-to-plex/raw/beta-branch/moz.zip)
 2. Go to [about:addons](#)
 3. Click the gear icon (drop-down menu)
 5. Click `Install Add-on From File...` and choose the ZIP you downloaded
