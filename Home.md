@@ -99,6 +99,10 @@ The sites used as search engines (IMDb, TMDb, and TVDb) will automatically creat
 34. [Indomovie](https://indomovie.club)<sup>5/6</sup>
 35. [Kitsu](https://kitsu.io/)<sup>6</sup>
 36. [Redbox](https://redbox.com/)<sup>6</sup>
+37. [Freeform (Go)](http://freeform.go.com/)<sup>6</sup>
+38. [Free Movies Cinema](https://freemoviescinema.com/)<sup>6</sup>
+39. [SnagFilms](https://snagfilms.com/)<sup>6</sup>
+40. [Fox Searchlight](http://foxsearchlight.com/)<sup>6</sup>
 
 </details>
 
