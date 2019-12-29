@@ -1,5 +1,6 @@
 ### Getting Started
 * [[Installation Guide]]
+* [[FAQs]]
 * [[Settings]]
     <details>
         <summary>Advance Settings</summary>
@@ -18,9 +19,6 @@
         * [Login Settings](/SpaceK33z/web-to-plex/wiki/:Medusa:Login)
     * Ombi Settings
         * [Login Settings](/SpaceK33z/web-to-plex/wiki/:Ombi:Login)
-    * Plex Settings
-        * [Login Settings](/SpaceK33z/web-to-plex/wiki/:Plex:Login)
-        * [Advance Settings](/SpaceK33z/web-to-plex/wiki/:Plex:Advance)
     * Radarr Settings
         * [Login Settings](/SpaceK33z/web-to-plex/wiki/:Radarr:Login)
     * Sick Beard Settings
@@ -31,6 +29,10 @@
         * [Login Settings](/SpaceK33z/web-to-plex/wiki/:Watcher:Login)
     </details>
 
+    * Plex Settings
+        * [Login Settings](/SpaceK33z/web-to-plex/wiki/:Plex:Login)
+        * [Advance Settings](/SpaceK33z/web-to-plex/wiki/:Plex:Advance)
+
     * [Default Sites](/SpaceK33z/web-to-plex/wiki/:Sites:Default)
     * [Experimental Sites](/SpaceK33z/web-to-plex/wiki/:Sites:Experimental)
     * [Media Handling](/SpaceK33z/web-to-plex/wiki/:Media)
@@ -38,7 +40,6 @@
     * [Proxy Settings](/SpaceK33z/web-to-plex/wiki/:Connect:Proxy)
     * [Search Settings](/SpaceK33z/web-to-plex/wiki/:Search)
     * [Theme Settings](/SpaceK33z/web-to-plex/wiki/:Theme)
-* [[FAQs]]
 
 ### Issues/Error Reporting
 * [Issues](/SpaceK33z/web-to-plex/issues)
