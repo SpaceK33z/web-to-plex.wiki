@@ -1,15 +1,12 @@
-**Getting Started**
+### Getting Started
 * [[Installation Guide]]
 * [[Settings]]
 * [[FAQs]]
 
-----
-
-**Error Reporting**
+### Issues/Error Reporting
+* [Issues](/SpaceK33z/web-to-plex/issues)
 * [[Fail Location (Bug Creator)]]
 
-----
-
-**Change Log**
+### Change Logs
 * [[Changelog]]
 * [[Changelog BETA]]
