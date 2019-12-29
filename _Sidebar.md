@@ -1,7 +1,10 @@
 **Getting Started**
 * [[Installation Guide]]
 * [[FAQs]]
+* [[Settings]]
 
+<!-- Settings -->
+<!--
 <details>
 <summary><strong>Settings</strong></summary>
 
@@ -35,6 +38,8 @@
 * [Search Settings](/SpaceK33z/web-to-plex/wiki/:Search)
 * [Theme Settings](/SpaceK33z/web-to-plex/wiki/:Theme)
 </details>
+
+-->
 
 **Issues/Error Reporting**
 * [Issues](/SpaceK33z/web-to-plex/issues)
