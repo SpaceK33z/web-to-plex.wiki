@@ -1,8 +1,9 @@
-### Getting Started
+**Getting Started**
 * [[Installation Guide]]
 * [[FAQs]]
+
 <details>
-<summary>Settings</summary>
+<summary><strong>Settings</strong></summary>
 
 * Advance Settings
     * [API Keys](/SpaceK33z/web-to-plex/wiki/:Advance:API)
@@ -35,10 +36,10 @@
 * [Theme Settings](/SpaceK33z/web-to-plex/wiki/:Theme)
 </details>
 
-### Issues/Error Reporting
+**Issues/Error Reporting**
 * [Issues](/SpaceK33z/web-to-plex/issues)
 * [[Fail Location (Bug Creator)]]
 
-### Change Logs
+**Change Logs**
 * [[Changelog]]
 * [[Changelog BETA]]
