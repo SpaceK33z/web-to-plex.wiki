@@ -1,7 +1,8 @@
 **Getting Started**
+* [[Finding an authentication token / X-Plex-Token]]
 * [[Installation Guide]]
-* [[FAQs]]
 * [[Settings]]
+* [[FAQs]]
 
 <!-- Settings -->
 <!--
