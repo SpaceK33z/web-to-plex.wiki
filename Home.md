@@ -65,7 +65,7 @@ The sites used as search engines (IMDb, TMDb, and TVDb) will automatically creat
 
 1.  [Movieo](http://movieo.me/)
 2.  [IMDb](http://imdb.com/)
-3.  [Trakt.tv](https://trakt.tv/)
+3.  [Trakt](https://trakt.tv/)
 4.  [Letterboxd](https://letterboxd.com/)
 5.  [GoStream](https://gostream.site/)<sup>1</sup>
 6.  [TV Maze](http://www.tvmaze.com/)
@@ -103,6 +103,9 @@ The sites used as search engines (IMDb, TMDb, and TVDb) will automatically creat
 38. [Free Movies Cinema](https://freemoviescinema.com/)<sup>6</sup>
 39. [SnagFilms](https://snagfilms.com/)<sup>6</sup>
 40. [Fox Searchlight](http://foxsearchlight.com/)<sup>6</sup>
+41. [Verizon](https://tv.verizon.com/)<sup>5</sup>
+42. [Tubi](https://tubitv.com/)
+43. [Plex](https://app.plex.tv/)
 
 </details>
 
