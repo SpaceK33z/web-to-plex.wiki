@@ -4,6 +4,9 @@
 * [[Settings]]
 * [[FAQs]]
 
+**Developer Center**
+* [[Writing a Plugin]]
+
 <!-- Settings -->
 <!--
 <details>
