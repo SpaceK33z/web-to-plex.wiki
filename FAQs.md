@@ -34,7 +34,7 @@ This is used in order to add the Web to Plex button to the site.
 For Couchpotato users, this is also used to communicate with Couchpotato (as it requires content embedding).
 
 ## What about my privacy? How are my credentials used/stored?
-Your credentials are used only to communicate with that service, i.e. your Couchpotato credentials won't be sent to Watcher 3, only to Couchpotato.
+[[Privacy Policy]]: Your credentials are used only to communicate with the respective service (i.e. your Couchpotato credentials won't be sent to Watcher 3, only to Couchpotato).
 
 **When sending a request to a service, [Basic Access Authorization](https://wikipedia.org/wiki/Basic_access_authroization) will be used.**
 
@@ -42,6 +42,7 @@ Your credentials are stored according to your browser's settings:
   - **Chrome/Chromium**: remotely (if enabled) on Google's password servers, and/or locally (on your device)
   - **Firefox**: locally (on your device)
   - **Safari**: remotely (if enabled) on Apple's password servers, and/or locally (on your device)
+  - **Edge**: remotely (if enabled) on Microsoft's password servers, and/or locally (on your device)
 
 More information on how your credentials are stored can be found in your browser's settings.
 
@@ -65,6 +66,6 @@ Sites (other than **Plex It!**) are never sent any data from this extension. The
 **Plex It!** is sent the same information above, as well as the item's image (if available) once the "add to Plex It!" button is pressed by the user.
 
 ## What if I visit a site that's not on the supported list?
-Sites not approved for full implementation can be found under the [**Site Settings | Experimental Sites**](https://github.com/SpaceK33z/web-to-plex/wiki/Settings#site-settings--experimental-sites) section of the options page. If the site isn't on that list either, Web to Plex doesn't bother running.
+Sites not approved for full implementation can be found under the [**Site Settings | Experimental Sites**](https://github.com/SpaceK33z/web-to-plex/wiki/Settings#site-settings--experimental-sites) section of the options page. If the site isn't on that list or the Default Sites' list, Web to Plex doesn't bother running.
 
-Sites that are on this list must be enabled by the user before they will work.
+Sites that are on the experimental list must be enabled by the user before they will work.
