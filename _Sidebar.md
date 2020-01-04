@@ -3,6 +3,7 @@
 * [[Installation Guide]]
 * [[Settings]]
 * [[FAQs]]
+* [[Privacy Policy]]
 
 **Developer Center**
 * [[Writing a Plugin]]
