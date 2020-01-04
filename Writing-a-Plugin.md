@@ -99,10 +99,10 @@ let plugin = {
     - Edge: `Ctrl + Shift + I` **OR** `Cmd + Shift + I`
 2. Once you've got the **selector(s)** for the element(s) you want your plugin to grab, you can add:
     ```javascript
-    let element = $("Enter **selector(s)** here");
+    let element = $("<Element Selector(s)>");
     ```
     - `element` is now an Array of all elements matching the selector
-    - `$` is a special function contained only within Web to Plex, after calling it, the Array will have these special properties/methods:
+    - `$` is a special function contained only within Web to Plex. After calling it, the Array will have these special properties/methods:
         - `.first` &mdash; The first element that was found
         - `.last` &mdash; The last element that was found
         - `.child(n)` &mdash; Grabs the nth child (similar to CSS' `:nth-child(n)`)
