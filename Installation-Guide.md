@@ -1,9 +1,9 @@
 # Installing **Web to Plex** using a storefront
 **Chrome Web Store `stable` &mdash; Chrome, and Opera**
-- Install the extension via [Chrome Web Store](https://chrome.google.com/webstore/detail/movieo-to-plex/kmcinnefmnkfnmnmijfmbiaflncfifcn)
+- Install the extension via [Chrome Web Store](https://chrome.google.com/webstore/detail/web-to-plex/cbpdknicmfolbdpakjihphblioajkcfl)
 
 **Firefox Add-ons `stable` &mdash; Firefox**
-- Install the extension via [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/web-to-plex/)
+- Install the extension via [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/web-2-plex/)
 
 **Microsoft Addons `prototype` &mdash; Edge**
 - Install the extension via [Microsoft Addons](https://microsoftedge.microsoft.com/addons/detail/njkjmenckbpknhnepepbiikcjeboooon)
