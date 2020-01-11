@@ -2,6 +2,8 @@
 
 ![Examples](https://github.com/SpaceK33z/web-to-plex/blob/master/example.png)
 
+### All `v3.4` and below versions will need to be updated manually and are *not* backwards compatible.
+
 This browser extension searches your [Plex Media Server (PMS)](https://www.plex.tv/downloads/) for movies/shows on sites like [IMDb](https://imdb.com), letting you immediately go to the item in Plex, if it is available. If the item isn't found on your Plex Server, then a download button is added instead.
 
 ----
@@ -31,26 +33,21 @@ Optionally, you can configure your NZB Manager(s) (see support table) in the ext
 
 ## Features
 ### Easy login
-You can log into Plex using either an access token, your credentials (username/password), or Ombi (if setup).
+When filling out the options, you can log into Plex, use an access token, or use Ombi (if setup).
 
 ### Download (![download icon](https://github.com/SpaceK33z/web-to-plex/blob/master/src/img/16.png))
-On certain sites (denoted with the "download" icon), the user can choose to save/engage media directly, instead of waiting for their NZB manager to find the item.
+On certain sites (denoted with the "download" icon), you can choose to save media directly, versus waiting for your NZB manager to find the item.
 
 ### Plex It! (![plex it icon](https://github.com/SpaceK33z/web-to-plex/blob/master/src/img/plexit.16.png))
-Click the icon to open **Plex It!** (left sidebar), click it again to add the current item(s) to your list.
-
-It's primary purpose is to provide a watchlist service on sites that don't support watchlists.
+Click the icon to open **Plex It!** (left sidebar), click it again to add the current item(s) to your watch-list.
 
 ### Hide Web to Plex (![hide icon](https://github.com/SpaceK33z/web-to-plex/blob/master/src/img/hide.16.png))
-Use this to hide the **Web to Plex** button. It changes the button's opacity to 10% to make it almost invisible so that it isn't as distracting on sites like Netflix.
+Use this to hide the **Web to Plex** button so that it isn't as distracting on sites like Netflix.
 
 ### Reload Web to Plex (![reload icon](https://github.com/SpaceK33z/web-to-plex/blob/master/src/img/reload.16.png))
-Use this to reload **Web to Plex** on the current page. This can sometimes fix loading issues or cache errors.
+Use this to reload **Web to Plex** on the current page. This can sometimes fix loading issues or caching errors.
 
-### Plex URL
-This is a *moderately advance* setting, but is very useful to know. If you know your Plex server's URL (e.g. `https://localhost:32400`), then you can specify this and avoid bandwidth usage, as the extension will communicate with Plex on your device instead of `https://app.plex.tv/`.
-
-### Find this | Right Click
+### Right Click | Find **this**
 If you aren't satisfied with a found item, or it is incorrect, you can right click the page and use the **Web to Plex | Find "XYZ"** feature to search for the item.
 
 The sites used as search engines (IMDb, TMDb, and TVDb) will automatically create a cached version of the information (for "Local Search" results).
@@ -61,7 +58,7 @@ The sites used as search engines (IMDb, TMDb, and TVDb) will automatically creat
 
 <article>
 <details>
-<summary> <i>Sites</i> </summary>
+<summary> <b>Click to expand</b> </summary>
 
 1.  [Movieo](http://movieo.me/)
 2.  [IMDb](http://imdb.com/)
