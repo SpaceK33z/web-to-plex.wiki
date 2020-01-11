@@ -58,7 +58,7 @@ The sites used as search engines (IMDb, TMDb, and TVDb) will automatically creat
 
 <article>
 <details>
-<summary> <b>Click to expand</b> </summary>
+<summary> <b><i>Click to expand</i></b> </summary>
 
 1.  [Movieo](http://movieo.me/)
 2.  [IMDb](http://imdb.com/)
