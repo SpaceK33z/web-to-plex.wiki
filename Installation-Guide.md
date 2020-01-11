@@ -21,7 +21,7 @@
 1. Download the [Mozilla package](https://github.com/SpaceK33z/web-to-plex/raw/master/moz.xpi)
 2. Follow the prompts to install the extension
 
-**Compiled Package (.crx) `prototype` `latest` &mdash; Edge**
+**Compiled Package (.crx) `prototype` `latest` &mdash; Edge ([Developer Mode](#enabling-developer-mode-for-edge) must be enabled)**
 1. Download the [Edge package](https://github.com/SpaceK33z/web-to-plex/raw/master/win.crx)
 2. Follow the prompts to install the extension
 
