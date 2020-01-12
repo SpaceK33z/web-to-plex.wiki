@@ -16,7 +16,7 @@
 **What You'll Need:**
 - Obviously:
   - a text editor (to make files)
-  - a supported version of Web to Plex (at least v4.1)
+  - a supported version of Web to Plex (at least `v4.1`)
   - a supported browser
   - a basic knowledge of JavaScript (Vanilla, a.k.a. "Ordinary")
 
