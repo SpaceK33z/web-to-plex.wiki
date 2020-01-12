@@ -94,9 +94,9 @@ let plugin = {
 
 ## Getting access to the DOM (webpage)
 1. It's good practice to inspect the page and get the lowest and/or most unique selector(s) of an element/group of elements
-    - Chrome, and Opera: `Ctrl + Shift + I` **OR** `Cmd + Shift + I`
+    - Chrome, and Opera: `F12` **OR** `Ctrl + Shift + I` **OR** `Cmd + Shift + I`
     - Firefox: `F12`
-    - Edge: `Ctrl + Shift + I` **OR** `Cmd + Shift + I`
+    - Edge: `F12` **OR** `Ctrl + Shift + I` **OR** `Cmd + Shift + I`
 2. Once you've got the **selector(s)** for the element(s) you want your plugin to grab, you can add:
     ```javascript
     let element = $("<Element Selector(s)>");
