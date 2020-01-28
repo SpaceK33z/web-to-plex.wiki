@@ -22,25 +22,27 @@
 
 ## Setup
 1. Unpackage Web to Plex, so that you have access to all of its files
-    - Chrome, and Opera: [src.zip](https://github.com/SpaceK33z/web-to-plex/blob/master/src.zip)
-    - Firefox: [moz.zip](https://github.com/SpaceK33z/web-to-plex/blob/master/moz.zip)
+    - Chrome: [src.zip](https://github.com/SpaceK33z/web-to-plex/blob/master/src.zip)
     - Edge: [win.zip](https://github.com/SpaceK33z/web-to-plex/blob/master/win.zip)
+    - Firefox: [moz.zip](https://github.com/SpaceK33z/web-to-plex/blob/master/moz.zip)
+    - Opera: [opa.zip](https://github.com/SpaceK33z/web-to-plex/blob/master/opa.zip)
 2. Navigate to the appropriate directory (folder)
-    - Chrome, and Opera: `\src`
-    - Firefox (only contains `\moz`): `\moz`
+    - Chrome: `\src`
     - Edge: `\win`
+    - Firefox (only contains `\moz`): `\moz`
+    - Opera (only contains `\opa`): `\opa`
 3. Navigate to `\cloud\plugin`
-    - Firefox's plugins **must** begin with `plugin.`
+    - Firefox and Opera plugins **must** begin with `plugin.`
 4. Create `{site-name}.js`
-    - For Firefox, `plugin.{site-name}.js`
-5. Inside of `{site-name}.js` (`plugin.{site-name}.js` for Firefox), you must create a JSON object named `plugin`
+    - For Firefox and Opera, `plugin.{site-name}.js`
+5. Inside of `{site-name}.js` (`plugin.{site-name}.js` for Firefox and Opera), you must create a JSON object named `plugin`
     ```javascript
     let plugin = { ... };
     ```
 6. The `plugin` variable **must** contain these values:
     - The URL(s) Web to Plex should run on: `"url": "<URL RegExp>"`
     - The function Web to Plex will call on when ready: `"init": function(<Boolean IsReady>) { ... }`
-7. After that, you must give the user the option to enable the site by altering `\options\index.js` (`\options.js` for Firefox)
+7. After that, you must give the user the option to enable the site by altering `\options\index.js` (`\options.js` for Firefox and Opera)
 
 <details>
 <summary><b>Example of what's been shown so far (Redbox.com for Chrome):</b></summary>
@@ -53,14 +55,14 @@ Web to Plex
 >           \plugin
 >               + redbox.js
 ```
-*Firefox*
+*Firefox*/*Opera*
 ```
 Web to Plex
 >   \moz
 >       + plugin.redbox.js
 ```
 
-> `\options\index.js` (`\options.js` for Firefox)
+> `\options\index.js` (`\options.js` for Firefox and Opera)
 ```javascript
 // ...
         __options__ = [
@@ -77,7 +79,7 @@ let plugins = {
 // ...
 ```
 
-> `\plugins\cloud\redbox.js` (`plugin.redbox.js` for Firefox)
+> `\plugins\cloud\redbox.js` (`plugin.redbox.js` for Firefox and Opera)
 ```javascript
 let plugin = {
     "url": "https://redbox.com/",
@@ -94,9 +96,8 @@ let plugin = {
 
 ## Getting access to the DOM (webpage)
 1. It's good practice to inspect the page and get the lowest and/or most unique selector(s) of an element/group of elements
-    - Chrome, and Opera: `F12` **OR** `Ctrl + Shift + I` **OR** `Cmd + Shift + I`
+    - Chrome, Edge and Opera: `F12` **OR** `Ctrl + Shift + I` **OR** `Cmd + Shift + I`
     - Firefox: `F12`
-    - Edge: `F12` **OR** `Ctrl + Shift + I` **OR** `Cmd + Shift + I`
 2. Once you've got the **selector(s)** for the element(s) you want your plugin to grab, you can add:
     ```javascript
     let element = $("<Element Selector(s)>");
