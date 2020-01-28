@@ -404,9 +404,9 @@ let plugin = {
 - Where `<requirements>` is a comma separated list of:
     - `client` `clientid` - the API key to Plex (also known as the "Client ID")
     - `server` `servers` - the server address(es) to Plex
-    - `token` `tokens` - the user's API keys to their Managers & Plex
+    - `token` `tokens` - the user's API keys to their Managers (Radarr, Sonarr, etc.) & Plex
     - `url` `urlroot` `proxy` - the URLs to the user's Managers; and the user's proxy settings (URL and Headers)
-    - `username` `usernames` - the user's usernames to their Managers (Radarr, Sonarr, etc.)
+    - `username` `usernames` - the user's usernames to their Managers
     - `password` `passwords` - the user's passwords to their Managers
     - `storage` - the user's folder locations of their Managers
     - `quality` `qualities` - the user's quality settings for their Managers
