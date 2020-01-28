@@ -402,16 +402,17 @@ let plugin = {
     // "Your Plugin Name" requires: <requirements>
     ```
 - Where `<requirements>` is a comma separated list of:
+    - `client` `clientid` - the API key to Plex (also known as the "Client ID")
+    - `server` `servers` - the server address(es) to Plex
+    - `token` `tokens` - the user's API keys to their Managers & Plex
+    - `url` `urlroot` `proxy` - the URLs to the user's Managers; and the user's proxy settings (URL and Headers)
     - `username` `usernames` - the user's usernames to their Managers (Radarr, Sonarr, etc.)
     - `password` `passwords` - the user's passwords to their Managers
-    - `token` `tokens` - the user's API tokens to their Managers
-    - `api` `client` `clientid` - the user's API token to Plex
-    - `server` `servers` - the user's server address(es) to Plex
-    - `url` `urlroot` `proxy` - the URLs to the user's Managers; and the user's proxy settings (URL and Headers)
     - `storage` - the user's folder locations of their Managers
+    - `quality` `qualities` - the user's quality settings for their Managers
     - `cache` - the user's cached data: permissions, searches, etc.
     - `builtin` `plugin` - the user's enabled/disabled sites
-    - `quality` `qualities` - the user's quality settings for their Managers
+    - `api` - the user's external API keys (TMDb, OMDb, etc.)
 - Once the user accepts the prompt, all related values will be available in the `configuration` variable, such as `configuration.TMDbAPI`
 
 ----
