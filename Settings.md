@@ -46,7 +46,7 @@
 ----
 
 # Other Settings
-> ## [Theme Settings](/SpaceK33z/web-to-plex/wiki/:Theme)
+> ## [Theme Settings](/SpaceK33z/web-to-plex/wiki/-Theme)
 > **Use this section to customize Web to Plex's look and feel**
 
 ----
@@ -66,17 +66,17 @@
 
 ----
 
-> ## [Media Settings](/SpaceK33z/web-to-plex/wiki/:Media)
+> ## [Media Settings](/SpaceK33z/web-to-plex/wiki/-Media)
 > **Use this section to control how the extension handles lists of items**
 
 ----
 
-> ## [Notification Settings](/SpaceK33z/web-to-plex/wiki/:Notification)
+> ## [Notification Settings](/SpaceK33z/web-to-plex/wiki/-Notification)
 > **Use this section to control notifications from the extension**
 
 ----
 
-> ## [Search Settings](/SpaceK33z/web-to-plex/wiki/:Search)
+> ## [Search Settings](/SpaceK33z/web-to-plex/wiki/-Search)
 > **Use this section to control how the extension searches for media**
 
 ----
