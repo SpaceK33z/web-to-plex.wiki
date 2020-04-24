@@ -150,7 +150,7 @@ let plugin = {
         let movie_year  = $("[data-test-id$='-info'i]").first; // Movie's year
         let movie_image = $("[data-test-id$='-img'i]").first;  // Movie's poster
 
-        return { title: movie_title, type: "movie", year: movie_year, image: movie_image };
+        return { title: movie_title, type: "movie", year: movie_year, image: movie_image.src };
     }
 };
 ```
@@ -183,7 +183,7 @@ let plugin = {
             let movie_year  = $("[data-test-id$='-info'i]").first;
             let movie_image = $("[data-test-id$='-img'i]").first;
 
-            return { title: movie_title, type: "movie", year: movie_year, image: movie_image };
+            return { title: movie_title, type: "movie", year: movie_year, image: movie_image.src };
         }
     };
     ```
@@ -200,7 +200,7 @@ let plugin = {
             let item_year  = $("[data-test-id$='-info'i]").first; // Item's year
             let item_image = $("[data-test-id$='-img'i]").first;  // Item's poster
 
-            return { title: item_title, type: "movie", year: item_year, image: item_image };
+            return { title: item_title, type: "movie", year: item_year, image: item_image.src };
         }
     };
     ```
@@ -224,7 +224,7 @@ let plugin = {
             let item_image = $("[data-test-id$='-img'i]").first;  // Item's poster
             let item_type = plugin.whatsMyType(); // Item's type
 
-            return { title: item_title, type: item_type, year: item_year, image: item_image };
+            return { title: item_title, type: item_type, year: item_year, image: item_image.src };
         },
 
         "whatsMyType": function() {
@@ -265,7 +265,7 @@ let plugin = {
             let item_image = $("[data-test-id$='-img'i]").first;
             let item_type = plugin.whatsMyType();
 
-            return { title: movie_title, type: item_type, year: movie_year, image: movie_image };
+            return { title: item_title, type: item_type, year: item_year, image: item_image.src };
         },
 
         "whatsMyType": function() {
@@ -304,7 +304,7 @@ let plugin = {
             let item_image = $("[data-test-id$='-img'i]").first;
             let item_type = plugin.whatsMyType();
 
-            return { title: movie_title, type: item_type, year: movie_year, image: movie_image };
+            return { title: item_title, type: item_type, year: item_year, image: item_image.src };
         },
 
         "whatsMyType": function() {
@@ -339,7 +339,7 @@ let plugin = {
                 return 3000;
             // come back in 3s
 
-            return { title: movie_title, type: item_type, year: movie_year, image: movie_image };
+            return { title: item_title, type: item_type, year: item_year, image: item_image.src };
         },
 
         "whatsMyType": function() {
@@ -381,7 +381,7 @@ let plugin = {
             let item_image = $("[data-test-id$='-img'i]").first;
             let item_type = plugin.whatsMyType();
 
-            return { title: movie_title, type: item_type, year: movie_year, image: movie_image };
+            return { title: item_title, type: item_type, year: item_year, image: item_image.src };
         },
 
         "whatsMyType": function() {
@@ -443,7 +443,7 @@ let plugin = {
 	"init": (ready) => {
 		let title = $('#title').first,
 			year  = $('#year').first,
-			image = $('#image').first,
+			image = $('#image').first.src,
 			type  = plugin.getType();
 
 		return { type, title, year, image };
